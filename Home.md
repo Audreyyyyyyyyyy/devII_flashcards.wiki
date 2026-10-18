@@ -199,7 +199,13 @@ Pour chaque donnée, préciser :
  | *Copier* | *Professeur* | *F-xx* |
  | *Modifier* | *Professeur* | *F-xx* |
 
-
+***D-05 Carte***  *Contenu : nom, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
+ | *Opération* | *Acteur* | *Fonctionnalité* |
+ | --- | --- | --- |
+ | *Créer* | *Professeur* | *F-xx* |
+ | *Consulter* | *Elève, professeur, admin* | *F-xx* |
+ | *Retirer* | *Professeur* | *F-xx* |
+ | *Modifier* | *Professeur* | *F-xx* |
 
 
 
