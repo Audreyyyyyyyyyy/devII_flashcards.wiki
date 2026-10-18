@@ -85,6 +85,9 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
 - *RM-10 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
 - *RM-11 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
+- *RM-12 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
+- *RM-13 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
+- *RM-14 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
 - *RM-## : *
 - *RM-## : *
 - *RM-## : *
