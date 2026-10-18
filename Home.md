@@ -231,15 +231,12 @@ Le professeur crée les comptes de ses élèves, car il n'y a pas d'inscription 
 
 #### Critères d'acceptation
 
-- EF-02.1 : Le professeur crée le compte « Dupont Marie » : le compte apparaît dans la liste de ses élèves.
-- EF-02.2 : Le professeur valide le formulaire avec le prénom vide : le compte n'est pas créé et un message indique le champ manquant.
-- EF-02.3 : Le professeur désactive le compte d'un élève de son groupe : le compte est marqué comme désactivé et reste dans l'historique du groupe.
+- EF-02.1 : L'administrateur crée le compte « Dupont Marie » : le compte apparaît dans la liste de ses élèves.
+- EF-02.2 : L'administrateur valide le formulaire avec le prénom vide : le compte n'est pas créé et un message indique le champ manquant.
+- EF-02.3 : L'administrateur désactive le compte d'un élève de son groupe : le compte est marqué comme désactivé et reste dans l'historique du groupe.
 - EF-02.4 : Un élève dont le compte est désactivé tente de se connecter : la connexion est refusée.
 
-#### Données impliquées
 
-- crée un compte utilisateur (D-01) ;
-- désactive un compte utilisateur (D-01).
 
 #### Maquettes
 
