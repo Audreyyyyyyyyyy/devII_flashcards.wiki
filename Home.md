@@ -2,11 +2,16 @@
 
 # Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
 > **Note :** les sections Informations générales, 1 (Contexte)  2.1 à 2.3 (Description générale)  et 10 (glossaire) ont été rédigées par Da Silva Marques Lukas.
-> les sections 2.4, 2.5 et quelque modification de cohérance on été rédigées par Marchal Brian 
+
+> Les sections 2.4, 2.5 et quelques modifications de cohérence ont été rédigées par Marchal Brian 
+
+> Les sections 3.1 , 3.2 , 5 ont été rédigées par Ravalison Audrey 
+
+> Les sections 4,6,7,8 ont été rédigées par Ngassam Tchoupo Paule 
 
 ## Informations générales
 
-**Auteurs du document :** Da Silva Marques Lukas, Marchal Brian, Ravalison Audrey et Paul Tchoupo
+**Auteurs du document :** Da Silva Marques Lukas, Marchal Brian, Ravalison Audrey et Ngassam Tchoupo Paule 
 
 **Historique :**
 
@@ -649,8 +654,20 @@ A voir, réponse pas claire
 ## 10. Glossaire
 
 | Terme | Définition |
-| ----- | ---------- |
-| ...   | ...        |
+| --- | --- |
+| Boîte de Leitner | Système de révision où une carte avance de boîte en boîte quand elle est connue. Plus la boîte est élevée, plus la carte est revue rarement. |
+| Carte (flashcard) | Fiche avec un recto (mot ou expression), un verso (traduction) et éventuellement une phrase d'exemple. |
+| Paquet | Ensemble de cartes créé par un professeur. |
+| Groupe | Ensemble d'élèves qui suivent la même langue au même niveau. |
+| Répétition espacée | Méthode qui fait revoir une information à des intervalles de plus en plus longs pour mieux la mémoriser. |
+| Carte maîtrisée | Carte réussie en boîte 5, revue tous les 30 jours (RM-03). |
+| Carte en retard | Carte dont la date de révision est dépassée parce que l'élève n'a pas révisé. |
+| Gamification | Utilisation d'éléments de jeu (badges, médailles, classements) dans un outil. Exclue du projet. |
+| CECRL niveaux A1 à C1 | Niveaux de maîtrise d'une langue, de débutant (A1) à avancé (C1). |
+| MVP | Minimum Viable Product : première version minimale mais utile du produit. |
+| RGPD | Règlement général sur la protection des données. |
+| Recette | Phase de test et de validation du produit par le client. |
+| Critère d'acceptation | Condition concrète qui permet de vérifier qu'une exigence est satisfaite. |
 # Annexes
 
 Maquettes détaillées, exemples de données, schémas, comptes rendus ou transcripts des échanges avec le client, ...
