@@ -213,11 +213,11 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 #### Description
 
-L'administrateur crée les comptes des élèves, car il n'y a pas d'inscription libre (RM-11). Il peut aussi désactiver un compte, par exemple quand un élève quitte l'école.
+L'administrateur crée les comptes des élèves, car il n'y a pas d'inscription libre (RM-03). Il peut aussi désactiver un compte, par exemple quand un élève quitte l'école.
 
 #### Exigences
 
-- EF-02.1 L'administrateur peut créer un compte élève en indiquant son nom et son prénom (D-01, RM-11).
+- EF-02.1 L'administrateur peut créer un compte élève en indiquant son nom et son prénom (D-01, RM-03).
 - EF-02.2 Le système refuse la création d'un compte si le nom ou le prénom est vide.
 - EF-02.3 L'administrateur peut désactiver le compte d'un élève de l'un des groupes (D-01).
 - EF-02.4 Le système refuse la connexion à un compte désactivé.
@@ -270,15 +270,15 @@ L'école possède déjà un fichier Excel avec les noms des élèves et leurs gr
 
 #### Description
 
-L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses élèves. Un élève peut appartenir à plusieurs groupes (RM-12).
+L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses élèves. Un élève peut appartenir à plusieurs groupes (RM-01/RM-02).
 
 #### Exigences
 
-- EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-03, RM-12).
+- EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-03, RM-01/RM-02).
 - EF-04.2 L'administrateur peut ajouter un élève à un des groupes.
 - EF-04.3 L'administrateur peut retirer un élève d'un des groupes.
-- EF-04.4 Le système permet qu'un même élève appartienne à plusieurs groupes (RM-12).
-- EF-04.5 Le système n'affiche au professeur que les groupes dont il est responsable (RM-13).
+- EF-04.4 Le système permet qu'un même élève appartienne à plusieurs groupes (RM-01/RM-02).
+- EF-04.5 Le système n'affiche au professeur que les groupes dont il est responsable (RM-15).
 
 #### Critères d'acceptation
 
@@ -302,15 +302,15 @@ L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses él
 
 #### Description
 
-Le professeur crée des paquets de cartes pour sa langue. Chaque carte contient un mot ou une expression d'un côté, sa traduction de l'autre, et éventuellement une phrase d'exemple. Le professeur choisit, par paquet, si la révision se fait dans un sens ou dans les deux (RM-09). Il peut ajouter des cartes quand il le souhaite (RM-15), corriger une carte, ou en retirer une.
+Le professeur crée des paquets de cartes pour sa langue. Chaque carte contient un mot ou une expression d'un côté, sa traduction de l'autre, et éventuellement une phrase d'exemple. Le professeur choisit, par paquet, si la révision se fait dans un sens ou dans les deux (RM-10). Il peut ajouter des cartes quand il le souhaite (RM-13), corriger une carte, ou en retirer une.
 
 #### Exigences
 
 - EF-05.1 Le professeur peut créer un paquet en indiquant un nom et une langue (D-02).
-- EF-05.2 Le professeur peut choisir, pour un paquet, une révision dans un seul sens ou dans les deux sens (RM-09).
+- EF-05.2 Le professeur peut choisir, pour un paquet, une révision dans un seul sens ou dans les deux sens (RM-10).
 - EF-05.3 Le professeur peut ajouter une carte à un paquet en indiquant un recto et un verso (D-05).
 - EF-05.4 Le professeur peut ajouter une phrase d'exemple facultative à une carte (D-05).
-- EF-05.5 Le professeur peut ajouter une carte à un paquet à tout moment (RM-15).
+- EF-05.5 Le professeur peut ajouter une carte à un paquet à tout moment (RM-13).
 - EF-05.6 Le professeur peut modifier le contenu d'une carte (D-05).
 - EF-05.7 Le professeur peut retirer une carte d'un paquet (D-04). Les conséquences sur la progression des élèves sont à définir (QO-06).
 - EF-05.8 Le système n'autorise que le professeur propriétaire d'un paquet à le modifier.
@@ -371,22 +371,22 @@ Le professeur assigne un de ses paquets à l'un de ses groupes. Les élèves du 
 
 #### Description
 
-L'élève se connecte et révise les cartes que le système lui propose. Il retourne la carte, indique s'il la connaissait, et le système déplace la carte dans les boîtes selon les règles de la répétition espacée. L'élève ne choisit pas les cartes (RM-07).
+L'élève se connecte et révise les cartes que le système lui propose. Il retourne la carte, indique s'il la connaissait, et le système déplace la carte dans les boîtes selon les règles de la répétition espacée. L'élève ne choisit pas les cartes (RM-06).
 
 #### Exigences
 
-- EF-07.1 Le système propose à l'élève les cartes dont la date de révision est atteinte (RM-01, D-06).
+- EF-07.1 Le système propose à l'élève les cartes dont la date de révision est atteinte (RM-04, D-06).
 - EF-07.2 Le système propose les cartes à revoir avant les nouvelles cartes (RM-06).
-- EF-07.3 Le système ne propose pas plus de 20 nouvelles cartes par jour à un élève (RM-04).
-- EF-07.4 Le système propose chaque jour une nouvelle carte tant qu'elle n'est pas apprise (RM-05).
+- EF-07.3 Le système ne propose pas plus de 20 nouvelles cartes par jour à un élève (RM-08).
+- EF-07.4 Le système propose chaque jour une nouvelle carte tant qu'elle n'est pas apprise (RM-06).
 - EF-07.5 Le système affiche d'abord le recto de la carte (D-04).
 - EF-07.6 L'élève peut retourner la carte pour afficher le verso.
-- EF-07.7 Après avoir retourné la carte, l'élève peut choisir « je savais », « j'ai hésité » ou « je ne savais pas » (RM-02).
-- EF-07.8 Le système déplace la carte dans les boîtes selon la réponse de l'élève (RM-02, D-06).
-- EF-07.9 Le système fixe la date de prochaine révision selon la boîte de la carte (RM-01, RM-03).
-- EF-07.10 Pour un paquet à deux sens, le système suit la progression de chaque sens séparément (RM-09).
-- EF-07.11 Le système conserve les cartes en retard et les propose à l'élève à son retour (RM-08).
-- EF-07.12 Le système ne permet pas à l'élève de choisir lui-même les cartes à réviser (RM-07).
+- EF-07.7 Après avoir retourné la carte, l'élève peut choisir « je savais », « j'ai hésité » ou « je ne savais pas » (RM-18).
+- EF-07.8 Le système déplace la carte dans les boîtes selon la réponse de l'élève (RM-18, D-06).
+- EF-07.9 Le système fixe la date de prochaine révision selon la boîte de la carte (RM-04/RM-05).
+- EF-07.10 Pour un paquet à deux sens, le système suit la progression de chaque sens séparément (RM-10).
+- EF-07.11 Le système conserve les cartes en retard et les propose à l'élève à son retour (RM-09).
+- EF-07.12 Le système ne permet pas à l'élève de choisir lui-même les cartes à réviser (RM-06).
 
 #### Critères d'acceptation
 
@@ -446,7 +446,7 @@ L'élève peut voir dans quelle boîte se trouvent ses cartes, ce qui l'aide à 
 
 #### Description
 
-Le professeur peut fixer la date d'examen lors de l'assignation d'un paquet à un groupe. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, il est prévenu (RM-10). Les détails (qui est prévenu, par quel moyen, ce que « vu » signifie) restent à confirmer (QO-05).
+Le professeur peut fixer la date d'examen lors de l'assignation d'un paquet à un groupe. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, il est prévenu (RM-12). Les détails (qui est prévenu, par quel moyen, ce que « vu » signifie) restent à confirmer (QO-05).
 
 #### Exigences
 
@@ -479,7 +479,7 @@ Le professeur pourrait suivre la progression des élèves de ses groupes pour se
 #### Exigences
 
 - EF-10.1 Le professeur peut consulter la progression des élèves de ses groupes pour les paquets assignés (D-06).
-- EF-10.2 Le système ne montre pas au professeur les informations des élèves qui ne sont pas dans ses groupes (RM-13).
+- EF-10.2 Le système ne montre pas au professeur les informations des élèves qui ne sont pas dans ses groupes (RM-15/RM-16).
 
 #### Critères d'acceptation
 
