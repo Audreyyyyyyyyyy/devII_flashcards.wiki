@@ -72,7 +72,9 @@ Ce qui est inclus, et ce qui est explicitement exclu. Cet élément est importan
 
 Les exclusions doivent avoir été validées avec le client.
 
-## 2.4. Règles métier
+## 2.4. Règles métier 
+rédigé par Marchal Brian 
+L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
@@ -93,13 +95,6 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-17 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
 - *RM-18 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
 
-
-Où placer une règle métier ?
-
-- Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
-- Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
-
-Une règle ne doit jamais être décrite à deux endroits.
 
 ## 2.5. Données
 
