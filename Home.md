@@ -13,11 +13,11 @@ type: note
 
 # Informations sur le document
 
-- Titre
-- Auteurs
+- Titre : Cahier des charges – Application de révision par flashcards pour l'école de langues Lingua Viva
+- Auteurs : Brian Marchal, Audrey Ravalison, Lukas Da Silva Marques, Paule Tchoupo
 - Historique : dates des différentes versions, et modifications apportées à chaque version
 - Date de validation par le client
-- ...
+- Client : Mme Carmen López, directrice pédagogique, Lingua Viva
 
 ## Conventions d'identification
 
@@ -28,74 +28,140 @@ Chaque élément du cahier des charges reçoit un identifiant unique. Ces identi
 | Règle métier | RM-xx | RM-01 |
 | Donnée | D-xx | D-02 |
 | Fonctionnalité | F-xx | F-03 |
-| Exigence fonctionnelle | EF-xx.y (xx = numéro de la fonctionnalité) | EF-03.2 |
+| Exigence fonctionnelle | EF-xx.y  | EF-03.2|
 | Exigence non fonctionnelle | ENF-xx | ENF-04 |
 
 # 1. Contexte
 
-Objectif de cette section : avoir rapidement en tête les éléments et enjeux principaux permettant de comprendre le reste du document.
+Lingua Viva est une école de langues pour adultes située à Namur. Elle enseigne cinq langues : l'espagnol, l'anglais, le néerlandais, l'italien et l'allemand. L'école compte environ 300 élèves, répartis en une trentaine de groupes, du niveau A1 au niveau C1. Un groupe correspond à une langue et à un niveau, et chaque professeur gère ses propres groupes.
 
 ## 1.1. Présentation du client / de l'entreprise
 
-- Présentation du client
-- Présentation de son contexte métier et de ses enjeux
+La cliente, Mme Carmen López, est directrice pédagogique et professeure d'espagnol. Elle n'est pas informaticienne : elle décrit ses besoins pédagogiques et attend de l'équipe qu'elle propose les solutions techniques.
+
+Le site web actuel de l'école est une vitrine (horaires, contacts, photos). Il ne propose aucun outil pour les élèves.
 
 ## 1.2. Présentation du projet
 
-- Problématique à solutionner : quelle est la situation actuelle, et quels problèmes pose-t-elle ?
-- Présentation des parties prenantes (client, prestataires, ...)
-- Présentation des grandes lignes du projet
+**Problématique.**
+ Les élèves apprennent du vocabulaire en classe mais l'oublient rapidement. Il n'existe pas d'outil propre à l'école pour les aider à réviser régulièrement. Les applications du commerce ne conviennent pas à la cliente : elles contiennent de la publicité, fonctionnent par abonnement, peuvent revendre les données des utilisateurs et sont trop axées sur la gamification, ce qui ne convient pas à un public adulte. Elles ne permettent pas non plus d'utiliser les listes de vocabulaire des professeurs de l'école.
+
+**Parties prenantes.**
+
+| Partie prenante | Rôle dans le projet |
+| --- | --- |
+| Mme Carmen López (Lingua Viva) | Cliente, valide le cahier des charges et la recette |
+| Équipe de développement (étudiants) | Prestataire : analyse, conception, développement, tests et livraison |
+| Professeurs de Lingua Viva | Utilisateurs : créent les paquets de cartes, les groupes et les comptes élèves |
+| Élèves de Lingua Viva | Utilisateurs : révisent leur vocabulaire |
+| Administrateur | Utilisateur : corrige les erreurs techniques (personne à désigner, voir QO-07) |
+| Enseignant du cours Développement informatique II | Évalue le cahier des charges et le projet |
+
+**Grandes lignes du projet.** 
+Les professeurs créent des paquets de cartes (mot ou expression d'un côté, traduction de l'autre) et les assignent à leurs groupes. Les élèves révisent chez eux, sur un site web. L'outil leur indique chaque jour les cartes à revoir selon le principe de la répétition espacée, avec cinq boîtes de Leitner. Le professeur peut fixer une date d'examen, et l'outil prévient l'élève s'il n'a pas vu toutes les cartes une semaine avant.
 
 ## 1.3. Objectifs du projet
 
-- Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
-- Plus-value de la réalisation : qu'est-ce que le client va gagner avec ce projet ? Idéalement quantifiable.
-- Risques en cas de non-réalisation, alternatives possibles.
+| ID | Objectif | Mesure |
+| --- | --- | --- |
+| O-1 | Aider les élèves à mémoriser durablement leur vocabulaire grâce à la répétition espacée | 100 % des révisions planifiées selon les intervalles des boîtes définis en RM-01 et RM-03 |
+| O-2 | Donner à chaque élève, chaque jour, la liste des cartes à revoir sans qu'il ait à s'organiser | Chaque connexion propose les cartes dont la révision est due |
+| O-3 | Éviter que les élèves soient pris au dépourvu avant un examen | Une alerte est émise pour 100 % des élèves n'ayant pas vu toutes les cartes 7 jours avant la date d'examen (RM-10) |
+| O-4 | Fournir un outil propre, spécifique à l'école | 0 publicité, 0 abonnement, 0 transmission de données à des tiers (ENF-04) |
+| O-5 | Respecter la vie privée des élèves et des professeurs | Chaque rôle n'accède qu'aux données prévues (RM-13, ENF-02) |
+
+**Plus-value.** 
+Les élèves disposent d'un outil adapté à leur cours. Les professeurs réutilisent leurs propres listes de vocabulaire. L'école garde le contrôle de ses données. 
+
+
+**Risques en cas de non-réalisation.** 
+Les élèves continuent d'oublier le vocabulaire ou se tournent vers des applications commerciales, avec les inconvénients cités plus haut. L'alternative actuelle est la révision avec des cartes en carton, sans suivi ni rappel.
 
 # 2. Description générale
 
-Objectif de cette section : donner les grandes lignes de la solution à réaliser.
-
 ## 2.1. Vue d'ensemble du produit et de son environnement
 
-- Systèmes existants avec lesquels la solution doit cohabiter ou communiquer
-- Interfaces avec ces systèmes
-- ...
+Le produit est un site web de révision par flashcards. Les élèves l'utiliseront surtout sur ordinateur, à la maison ou à l'école. La cliente a confirmé qu'un site web était la solution la plus simple pour tout le monde.
 
 ## 2.2. Profils utilisateurs (acteurs)
 
-Pour chaque type d'utilisateur : qui il est, ce qu'il attend du système, son niveau de familiarité avec l'informatique, ses contraintes particulières.
+| Acteur | Description | Attentes | Particularités |
+| --- | --- | --- | --- |
+| Élève | Adulte, niveau A1 à C1, dans un ou plusieurs groupes | Savoir chaque jour quelles cartes revoir, réviser simplement, voir sa progression s'il le souhaite | Niveau informatique non précisé (QO-16). Utilise surtout un ordinateur. Sensible à la vie privée. |
+| Professeur | Enseignant de l'école, responsable de ses groupes | Créer et modifier ses paquets, les assigner à ses groupes, fixer une date d'examen, créer les comptes de ses élèves | Pas informaticien. Veut garder sa liberté pédagogique. |
+| Administrateur | Personne de confiance chargée de corriger les erreurs techniques | Pouvoir vérifier et corriger les contenus et les comptes | Ne doit pas voir les révisions des élèves ni leurs données personnelles (RM-13). Personne à désigner (QO-07). |
 
 ## 2.3. Périmètre
 
-Ce qui est inclus, et ce qui est explicitement exclu. Cet élément est important à préciser afin d'éviter les dérives de périmètre et les débordements de budget !
+**Inclus :**
 
-Les exclusions doivent avoir été validées avec le client.
+- connexion sécurisée par identifiant et mot de passe ;
+- gestion des comptes élèves et des groupes par les professeurs ;
+- création et gestion de paquets de cartes (recto, verso, phrase d'exemple facultative) ;
+- révision selon le système de cinq boîtes de Leitner, dans un ou deux sens selon le paquet ;
+- assignation d'un paquet à un groupe avec une date d'examen et alerte ;
+- copie d'un paquet d'un collègue ;
+- profil administrateur.
 
-## 2.4. Règles métier 
-*Rédigé par Marchal Brian.*
+**Exclus (validés par la cliente pendant l'entretien du 15/10/2026) :**
 
-*L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.*
+- QCM, examen ou note : la révision reste une auto-évaluation par l'élève ;
+- gamification (badges, médailles, classements) ;
+- inscription libre : seuls les professeurs créent les comptes ;
+- publicité, abonnement et revente de données.
 
-- *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
-- *RM-02 : Un élève peut appartenir à plusieurs groupes.*
-- *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
-- *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
-- *RM-05 : Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». C'est le système qui déplace la carte : « je savais » la fait avancer d'une boîte, « j'ai hésité » la laisse dans sa boîte, « je ne savais pas » la renvoie en boîte 1.*
-- *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
-- *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
-- *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
-- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
-- *RM-10 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
-- *RM-11 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
-- *RM-12 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
-- *RM-13 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
-- *RM-14 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
-- *RM-15 : Un professeur peut copier le paquet d'un collègue. L'original n'est pas modifié et le nom de l'auteur d'origine est conservé.*
-- *RM-16 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
-- *RM-17 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
-- *RM-18 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
+**Exclus provisoirement:**
 
+- mode hors ligne : la cliente n'a pas exprimé de besoin et nous laisse décider ;
+- application mobile native : la cliente indique que l'école n'a pas les moyens de développer plus qu'un site web .
+
+## 2.4. Règles métierun 
+
+## 2.4. Règles métier
+
+RM-01 Le système comporte cinq boîtes. Une carte est revue après 1 jour en boîte 1, 2 jours en boîte 2, 4 jours en boîte 3, 8 jours en boîte 4 et 16 jours en boîte 5.
+
+RM-02 Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». Avec « je savais », la carte avance d'une boîte. Avec « j'ai hésité », elle reste dans sa boîte. Avec « je ne savais pas », elle retourne en boîte 1.
+
+RM-03 Une carte pour laquelle l'élève répond « je savais » en boîte 5 est considérée comme maîtrisée et revue tous les 30 jours. 
+
+RM-04 Un élève reçoit au maximum 20 nouvelles cartes par jour. 
+
+RM-05 Une nouvelle carte est proposée chaque jour jusqu'à ce qu'elle soit apprise. 
+
+RM-06 Lors d'une séance, les cartes à revoir sont proposées avant les nouvelles cartes.
+
+RM-07 C'est le système qui choisit les cartes à réviser, pas l'élève.
+
+RM-08 Quand un élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour et reprend là où il en était, sans pénalité. 
+
+RM-09 Pour chaque paquet, le professeur choisit si les cartes se révisent dans un seul sens ou dans les deux sens. Chaque sens a son propre suivi de progression.
+
+RM-10 Si un paquet est assigné à un groupe avec une date d'examen, l'élève qui n'a pas vu toutes les cartes au moins 7 jours avant cette date doit être prévenu.
+
+RM-11 Les comptes sont créés par les professeurs. Il n'y a pas d'inscription libre. Un compte est identifié par le nom et le prénom de la personne, sans matricule.
+
+RM-12 Un groupe correspond à une langue et à un niveau (de A1 à C1). Chaque groupe est suivi par un professeur. Un élève peut appartenir à plusieurs groupes.
+
+RM-13 Un professeur ne voit que les informations qui concernent ses cours. L'administrateur n'a accès ni aux révisions des élèves, ni à leurs données personnelles.
+
+RM-14 Quand un professeur copie le paquet d'un collègue, l'original reste inchangé et le nom de l'auteur d'origine est conservé.
+
+RM-15 Un professeur peut ajouter des cartes à un paquet à tout moment.
+
+*Exemples :*
+
+- *RM-xx : Une période de cours dure 60 minutes.*
+- *RM-xx : Un employé a droit à 25 jours de congé par an.*
+- *RM-xx : Une réservation peut être annulée sans frais jusqu'à 24h à l'avance.*
+- *RM-xx : Les enfants de moins de 12 ans voyagent gratuitement.*
+
+Où placer une règle métier ?
+
+- Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
+- Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
+
+Une règle ne doit jamais être décrite à deux endroits.
 
 ## 2.5. Données
 
@@ -121,17 +187,6 @@ Pour chaque donnée, préciser :
 > | *Consulter* | *Patient (ses rendez-vous), médecin, secrétariat* | *F-02, F-03* |
 > | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
 > | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
-
-
-
->***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
-> | *Opération* | *Acteur* | *Fonctionnalité* |
-> | --- | --- | --- |
-| *Créer* | *Professeur, Admin* | *-* |
-> | *Consulter* | *Eleve, professeur, admin* | *-* |
-> | *-* | *-* | *-* |
-> | *-* | *— * | *—* |
-
 
 # 3. Exigences
 
