@@ -115,53 +115,29 @@ Le produit est un site web de révision par flashcards. Les élèves l'utilisero
 - mode hors ligne : la cliente n'a pas exprimé de besoin et nous laisse décider ;
 - application mobile native : la cliente indique que l'école n'a pas les moyens de développer plus qu'un site web .
 
-## 2.4. Règles métierun 
 
 ## 2.4. Règles métier
 
-RM-01 Le système comporte cinq boîtes. Une carte est revue après 1 jour en boîte 1, 2 jours en boîte 2, 4 jours en boîte 3, 8 jours en boîte 4 et 16 jours en boîte 5.
 
-RM-02 Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». Avec « je savais », la carte avance d'une boîte. Avec « j'ai hésité », elle reste dans sa boîte. Avec « je ne savais pas », elle retourne en boîte 1.
 
-RM-03 Une carte pour laquelle l'élève répond « je savais » en boîte 5 est considérée comme maîtrisée et revue tous les 30 jours. 
-
-RM-04 Un élève reçoit au maximum 20 nouvelles cartes par jour. 
-
-RM-05 Une nouvelle carte est proposée chaque jour jusqu'à ce qu'elle soit apprise. 
-
-RM-06 Lors d'une séance, les cartes à revoir sont proposées avant les nouvelles cartes.
-
-RM-07 C'est le système qui choisit les cartes à réviser, pas l'élève.
-
-RM-08 Quand un élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour et reprend là où il en était, sans pénalité. 
-
-RM-09 Pour chaque paquet, le professeur choisit si les cartes se révisent dans un seul sens ou dans les deux sens. Chaque sens a son propre suivi de progression.
-
-RM-10 Si un paquet est assigné à un groupe avec une date d'examen, l'élève qui n'a pas vu toutes les cartes au moins 7 jours avant cette date doit être prévenu.
-
-RM-11 Les comptes sont créés par les professeurs. Il n'y a pas d'inscription libre. Un compte est identifié par le nom et le prénom de la personne, sans matricule.
-
-RM-12 Un groupe correspond à une langue et à un niveau (de A1 à C1). Chaque groupe est suivi par un professeur. Un élève peut appartenir à plusieurs groupes.
-
-RM-13 Un professeur ne voit que les informations qui concernent ses cours. L'administrateur n'a accès ni aux révisions des élèves, ni à leurs données personnelles.
-
-RM-14 Quand un professeur copie le paquet d'un collègue, l'original reste inchangé et le nom de l'auteur d'origine est conservé.
-
-RM-15 Un professeur peut ajouter des cartes à un paquet à tout moment.
-
-*Exemples :*
-
-- *RM-xx : Une période de cours dure 60 minutes.*
-- *RM-xx : Un employé a droit à 25 jours de congé par an.*
-- *RM-xx : Une réservation peut être annulée sans frais jusqu'à 24h à l'avance.*
-- *RM-xx : Les enfants de moins de 12 ans voyagent gratuitement.*
-
-Où placer une règle métier ?
-
-- Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
-- Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
-
-Une règle ne doit jamais être décrite à deux endroits.
+- *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
+- *RM-02 : Un élève peut appartenir à plusieurs groupes.*
+- *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
+- *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
+- *RM-05 : Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». C'est le système qui déplace la carte : « je savais » la fait avancer d'une boîte, « j'ai hésité » la laisse dans sa boîte, « je ne savais pas » la renvoie en boîte 1.*
+- *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
+- *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
+- *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
+- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
+- *RM-10 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
+- *RM-11 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
+- *RM-12 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
+- *RM-13 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
+- *RM-14 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
+- *RM-15 : Un professeur peut copier le paquet d'un collègue. L'original n'est pas modifié et le nom de l'auteur d'origine est conservé.*
+- *RM-16 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
+- *RM-17 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
+- *RM-18 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
 
 ## 2.5. Données
 
