@@ -88,10 +88,10 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-12 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
 - *RM-13 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
 - *RM-14 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
-- *RM-## : *
-- *RM-## : *
-- *RM-## : *
-- *RM-## : *
+- *RM-15 : Un professeur peut copier le paquet d'un collègue. L'original n'est pas modifié et le nom de l'auteur d'origine est conservé.*
+- *RM-16 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
+- *RM-17 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
+- *RM-18 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
 
 
 Où placer une règle métier ?
