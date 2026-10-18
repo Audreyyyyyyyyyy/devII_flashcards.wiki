@@ -79,11 +79,19 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
 - *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).
 • *
+- *RM-05 : Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». C'est le système qui déplace la carte : « je savais » la fait avancer d'une boîte, « j'ai hésité » la laisse dans sa boîte, « je ne savais pas » la renvoie en boîte 1.*
+- *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
+- *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
+- *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
+- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour*
 - *RM-## : *
 - *RM-## : *
 - *RM-## : *
 - *RM-## : *
 - *RM-## : *
+- *RM-## : *
+
+
 Où placer une règle métier ?
 
 - Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
