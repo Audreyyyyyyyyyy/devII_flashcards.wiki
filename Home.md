@@ -82,9 +82,9 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
 - *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
 - *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
-- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour*
-- *RM-## : *
-- *RM-## : *
+- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
+- *RM-10 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
+- *RM-11 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
 - *RM-## : *
 - *RM-## : *
 - *RM-## : *
