@@ -51,7 +51,7 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
 
 ### 2.2. Profils utilisateurs
 
-- **Élève :** il se connectera à l'application et recevra ses 20 cartes du jour pour faire évoluer son vocabulaire. Il aura une progression personnalisée, à son rythme.
+- **Élève :** il se connectera à l'application et recevra ses cartes du jour pour faire évoluer son vocabulaire. Il aura une progression personnalisée, à son rythme.
 - **Professeur :** il aura accès à la progression de l'élève, mais ne pourra voir ni la durée ni l'heure des révisions. Il pourra seulement voir la progression de l'élève, et uniquement si celui-ci accepte de la partager.
 - **Administrateur :** c'est Mme López elle-même, avec peut-être un collègue si elle est débordée. Il crée les comptes des élèves et des professeurs, gère les groupes et importe les fichiers Excel ; elle insiste sur ce point, car sans import, les collègues ne suivront pas. Il ne corrige pas les cartes : chaque professeur corrige les siennes.
 
@@ -168,7 +168,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 
 **Fonctionnalités du MVP :** F-01 (se connecter), F-02 (gérer les comptes élèves), F-04 (gérer les groupes), F-05 (gérer les paquets et les cartes), F-06 (assigner un paquet à un groupe) et F-07 (réviser les cartes du jour).
 
-**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un professeur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-01 à RM-09) répondent à ce qu'elle attend. Pour le MVP, l'administrateur n'est pas nécessaire : les corrections se feront directement par l'équipe pendant la phase de démonstration.
+**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un administrateur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-01 à RM-09) répondent à ce qu'elle attend.
 
 ---
 
@@ -184,7 +184,7 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 #### Exigences
 
-- EF-01.1 Le système permet à un utilisateur de se connecter avec son identifiant et son mot de passe (D-01).
+- EF-01.1 Le système permet à un utilisateur de se connecter avec son identifiant et son mot de passe (D-01/D-02).
 - EF-01.2 Le système refuse la connexion si l'identifiant ou le mot de passe est incorrect.
 - EF-01.3 Le système n'affiche à l'utilisateur que les fonctionnalités liées à son rôle (RM-13).
 - EF-01.4 Le système permet à l'utilisateur de se déconnecter.
@@ -198,7 +198,7 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 #### Données impliquées
 
-- consulte le compte utilisateur (D-01) pour vérifier l'identifiant, le mot de passe et le rôle.
+- consulte le compte utilisateur (D-01/d-02) pour vérifier l'identifiant, le mot de passe et le rôle.
 
 #### Maquettes
 
@@ -259,7 +259,7 @@ L'école possède déjà un fichier Excel avec les noms des élèves et leurs gr
 
 #### Données impliquées
 
-- crée des comptes utilisateurs (D-01) et des groupes (D-02).
+- crée des comptes utilisateurs (D-01/D-02) et des groupes (D-03).
 
 ---
 
@@ -274,7 +274,7 @@ L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses él
 
 #### Exigences
 
-- EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-02, RM-12).
+- EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-03, RM-12).
 - EF-04.2 L'administrateur peut ajouter un élève à un des groupes.
 - EF-04.3 L'administrateur peut retirer un élève d'un des groupes.
 - EF-04.4 Le système permet qu'un même élève appartienne à plusieurs groupes (RM-12).
@@ -290,7 +290,7 @@ L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses él
 
 #### Données impliquées
 
-- crée et modifie un groupe (D-02) ;
+- crée et modifie un groupe (D-03) ;
 - consulte les comptes élèves (D-01).
 
 ---
@@ -306,12 +306,12 @@ Le professeur crée des paquets de cartes pour sa langue. Chaque carte contient 
 
 #### Exigences
 
-- EF-05.1 Le professeur peut créer un paquet en indiquant un nom et une langue (D-03).
+- EF-05.1 Le professeur peut créer un paquet en indiquant un nom et une langue (D-02).
 - EF-05.2 Le professeur peut choisir, pour un paquet, une révision dans un seul sens ou dans les deux sens (RM-09).
-- EF-05.3 Le professeur peut ajouter une carte à un paquet en indiquant un recto et un verso (D-04).
-- EF-05.4 Le professeur peut ajouter une phrase d'exemple facultative à une carte (D-04).
+- EF-05.3 Le professeur peut ajouter une carte à un paquet en indiquant un recto et un verso (D-05).
+- EF-05.4 Le professeur peut ajouter une phrase d'exemple facultative à une carte (D-05).
 - EF-05.5 Le professeur peut ajouter une carte à un paquet à tout moment (RM-15).
-- EF-05.6 Le professeur peut modifier le contenu d'une carte (D-04).
+- EF-05.6 Le professeur peut modifier le contenu d'une carte (D-05).
 - EF-05.7 Le professeur peut retirer une carte d'un paquet (D-04). Les conséquences sur la progression des élèves sont à définir (QO-06).
 - EF-05.8 Le système n'autorise que le professeur propriétaire d'un paquet à le modifier.
 
@@ -328,8 +328,8 @@ Le professeur crée des paquets de cartes pour sa langue. Chaque carte contient 
 
 #### Données impliquées
 
-- crée, modifie et consulte un paquet (D-03) ;
-- ajoute, modifie, consulte et retire une carte (D-04).
+- crée, modifie et consulte un paquet (D-04) ;
+- ajoute, modifie, consulte et retire une carte (D-05).
 
 #### Maquettes
 
@@ -348,7 +348,7 @@ Le professeur assigne un de ses paquets à l'un de ses groupes. Les élèves du 
 
 #### Exigences
 
-- EF-06.1 Le professeur peut assigner un paquet à un groupe dont il est responsable (D-05).
+- EF-06.1 Le professeur peut assigner un paquet à un groupe dont il est responsable (D-04).
 - EF-06.2 Le système rend les cartes du paquet disponibles à la révision pour chaque élève du groupe.
 - EF-06.3 Le système rend une carte ajoutée à un paquet déjà assigné disponible pour les élèves du groupe.
 
@@ -360,8 +360,7 @@ Le professeur assigne un de ses paquets à l'un de ses groupes. Les élèves du 
 
 #### Données impliquées
 
-- crée une assignation (D-05) ;
-- consulte le paquet (D-03) et le groupe (D-02).
+- consulte le paquet (D-04) et le groupe (D-03).
 
 ---
 
@@ -549,7 +548,6 @@ L'administrateur vérifie les paquets des cours et corrige les erreurs technique
 - consulte et corrige les paquets (D-03) et les cartes (D-04).
 
 ---
-
 ## 3.2. Exigences non fonctionnelles
 
 Les valeurs chiffrées marquées « proposition » sont des propositions de l'équipe que la cliente n'a pas encore validées (QO-17).
