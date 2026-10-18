@@ -608,22 +608,6 @@ Planning en semaines du quadrimestre :
 | S12 | Corrections finales, documentation (L5, L6, L7) |
 | **S13** | **Livraison finale (L4)** |
  
-```mermaid
-gantt
-    title Planning du projet
-    dateFormat  X
-    axisFormat S%s
-    section Analyse
-    Cahier des charges        :a1, 1, 3w
-    section Conception
-    Maquettes                 :a2, after a1, 2w
-    section Développement
-    MVP                       :a3, after a2, 3w
-    Version finale            :a4, after a3, 3w
-    section Clôture
-    Corrections et docs       :a5, after a4, 1w
-    Livraison finale          :milestone, after a5, 0d
-```
 
 ## 6.3. Retours vers le client
 
