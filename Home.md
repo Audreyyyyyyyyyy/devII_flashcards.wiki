@@ -170,42 +170,40 @@ Pour chaque donnée, préciser :
 ***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Professeur, Admin* | *F-xx* |
- | *Consulter* | *Eleve, professeur, admin* | *F-xx* |
- | *-* | *-* | *-* |
- | *-* | *-* | *-* |
+ | *Créer* | *Professeur, Admin* | *F-02* |
+ | *Consulter* | *Eleve, professeur, admin* | *F-01* |
+ 
 
 ***D-02 professeur***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Admin* | *F-xx* |
- | *Consulter* | *professeur, admin* | *F-xx* |
- | *-* | *-* | *-* |
- | *-* | *-* | *-* |
+ | *Consulter* | *professeur, admin* | *F-01* |
+
 
 ***D-03 groupe***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Admin* | *F-xx* |
- | *Consulter* | *professeur, admin* | *F-xx* |
- | *Modifier* | *Professeur* | *F-xx* |
+ | *Créer* | *Admin* | *F-03* |
+ | *Consulter* | *professeur, admin* | *F-* |
+ | *Modifier* | *Professeur* | *F-04* |
  | *-* | *-* | *-* |
 
 ***D-04 Paquet***  *Contenu : nom, thème, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Professeur* | *F-xx* |
+ | *Créer* | *Professeur* | *F-05* |
  | *Consulter* | *Elève, professeur, admin* | *F-xx* |
- | *Copier* | *Professeur* | *F-xx* |
- | *Modifier* | *Professeur* | *F-xx* |
+ | *Copier* | *Professeur* | *F-11* |
+ | *Modifier* | *Professeur* | *F-05/f-06* |
 
 ***D-05 Carte***  *Contenu : nom, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Professeur* | *F-xx* |
+ | *Créer* | *Professeur* | *F-05* |
  | *Consulter* | *Elève, professeur, admin* | *F-xx* |
  | *Retirer* | *Professeur* | *F-xx* |
- | *Modifier* | *Professeur* | *F-xx* |
+ | *Modifier* | *Professeur* | *F-05* |
 
 
 
