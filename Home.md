@@ -5,115 +5,81 @@ type: note
 ---
 # Template — Cahier des charges
 
-*Dans ce template, seuls les titres sont à conserver : supprimez les explications et les exemples avant d'y ajouter le contenu propre à votre projet*
 
-*Bien que divers exemples dans différents domaines sont présentés dans ce document, l'exemple principal utilisé concerne un système de prise de rendez-vous dans un cabinet médical.*  
+# Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
+> **Note :** les sections Informations générales, 1 (Contexte) et 2.1 à 2.3 (Description générale) ont été rédigées par Da Silva Marques Lukas.
 
-*Ce template a été rédigé le 27/09/2026 par V. Van den Schrieck dans sa version initiale, et corrigé/amélioré par interaction avec l'outil IA Claude Opus 5.5. (Moyen) le même jour (détection des incohérences et typos + diverses suggestions dont l'usage d'une convention d'identification)
+## Informations générales
 
-# Informations sur le document
+**Auteurs du document :** Da Silva Marques Lukas, Marchal Brian, Ravalison Audrey et Paul Tchoupo
 
-- Titre : Cahier des charges – Application de révision par flashcards pour l'école de langues Lingua Viva
-- Auteurs : Brian Marchal, Audrey Ravalison, Lukas Da Silva Marques, Paule Tchoupo
-- Historique : dates des différentes versions, et modifications apportées à chaque version
-- Date de validation par le client
-- Client : Mme Carmen López, directrice pédagogique, Lingua Viva
+**Historique :**
 
-## Conventions d'identification
+| Version | Date       | Modification         | Usage IA                   |
+| ------- | ---------- | -------------------- | -------------------------- |
+| V1      | 18/10/2026 | Création du document | Mise en forme/Mise en page et pistes |
 
-Chaque élément du cahier des charges reçoit un identifiant unique. Ces identifiants permettent d'y faire référence partout : dans le document lui-même, dans les diagrammes UML, les tests, les issues GitHub et lors de la recette.
+**Validation par le client :** En attente de validation
 
-| Élément | Format | Exemple |
-| --- | --- | --- |
-| Règle métier | RM-xx | RM-01 |
-| Donnée | D-xx | D-02 |
-| Fonctionnalité | F-xx | F-03 |
-| Exigence fonctionnelle | EF-xx.y  | EF-03.2|
-| Exigence non fonctionnelle | ENF-xx | ENF-04 |
+### Convention d'identification
 
-# 1. Contexte
+| Élément                    | Format  | Exemple |
+| -------------------------- | ------- | ------- |
+| Règle métier               | RM-xx   | RM-01   |
+| Donnée                     | D-xx    | D-02    |
+| Fonctionnalité             | F-xx    | F-03    |
+| Exigence fonctionnelle     | EF-xx.y | EF-03.2 |
+| Exigence non fonctionnelle | ENF-xx  | ENF-04  |
 
-Lingua Viva est une école de langues pour adultes située à Namur. Elle enseigne cinq langues : l'espagnol, l'anglais, le néerlandais, l'italien et l'allemand. L'école compte environ 300 élèves, répartis en une trentaine de groupes, du niveau A1 au niveau C1. Un groupe correspond à une langue et à un niveau, et chaque professeur gère ses propres groupes.
+## 1. Contexte
 
-## 1.1. Présentation du client / de l'entreprise
+### 1.1. Présentation du client
 
-La cliente, Mme Carmen López, est directrice pédagogique et professeure d'espagnol. Elle n'est pas informaticienne : elle décrit ses besoins pédagogiques et attend de l'équipe qu'elle propose les solutions techniques.
+Madame Carmen López est directrice pédagogique de Lingua Viva. Lingua Viva est une école de langues pour adultes située à Namur. Il y a plus ou moins 300 élèves répartis dans une trentaine de groupes, allant du niveau A1 au C1. Les langues enseignées sont l'anglais, l'espagnol, le néerlandais, l'italien et l'allemand. Il y a 12 professeurs au total. Carmen López est aussi professeure d'espagnol à côté de sa fonction de directrice pédagogique.
 
-Le site web actuel de l'école est une vitrine (horaires, contacts, photos). Il ne propose aucun outil pour les élèves.
+### 1.2. Présentation du projet
 
-## 1.2. Présentation du projet
+Ceux qui sont concernés sont les élèves, les professeurs, Carmen López et les auteurs du cahier des charges. Les élèves reçoivent actuellement des fiches en papier dans une boîte de Leitner. Le problème, c'est que ceux-ci n'étudient pas, les laissent dans un tiroir ou même les perdent. L'autre problème est que chaque élève a une boîte, ce qui devient vite encombrant, et chaque professeur doit gérer une dizaine de boîtes par classe. La boîte est comme un carnet d'entraînement personnel. Lorsqu'ils revoient les mots ensemble en classe, ils ont oublié la moitié des mots qu'ils devaient apprendre. Les applications actuelles ne conviennent pas, car celles-ci sont remplies de publicités et d'abonnements, et elles revendent aussi les données personnelles pour de la publicité.
 
-**Problématique.**
- Les élèves apprennent du vocabulaire en classe mais l'oublient rapidement. Il n'existe pas d'outil propre à l'école pour les aider à réviser régulièrement. Les applications du commerce ne conviennent pas à la cliente : elles contiennent de la publicité, fonctionnent par abonnement, peuvent revendre les données des utilisateurs et sont trop axées sur la gamification, ce qui ne convient pas à un public adulte. Elles ne permettent pas non plus d'utiliser les listes de vocabulaire des professeurs de l'école.
+### 1.3. Objectifs du projet
 
-**Parties prenantes.**
+1. **Améliorer la mémorisation du vocabulaire sur la durée.** Un mot est considéré comme retenu lorsque l'élève le reconnaît sans hésiter plusieurs mois après l'avoir vu en classe. L'objectif est qu'au moins 80 % des mots vus en classe soient reconnus sans hésitation 3 mois plus tard, mesuré à partir des réponses des élèves lors de leurs révisions.
+2. L'application permettra de réviser de manière à muscler sa mémoire. L'application offrira des intervalles espacés pour que l'élève retienne.
+3. Les élèves et les professeurs n'ont plus de boîtes à transporter, tout est dans l'application.
+4. Si l'élève oublie de revoir ses cartes, l'application le lui rappellera pour qu'il révise.
+5. L'application n'aura aucune publicité. Elle sera propre et personnalisée pour l'école, pour chaque professeur et pour chaque élève.
 
-| Partie prenante | Rôle dans le projet |
-| --- | --- |
-| Mme Carmen López (Lingua Viva) | Cliente, valide le cahier des charges et la recette |
-| Équipe de développement (étudiants) | Prestataire : analyse, conception, développement, tests et livraison |
-| Professeurs de Lingua Viva | Utilisateurs : créent les paquets de cartes, les groupes et les comptes élèves |
-| Élèves de Lingua Viva | Utilisateurs : révisent leur vocabulaire |
-| Administrateur | Utilisateur : corrige les erreurs techniques (personne à désigner, voir QO-07) |
-| Enseignant du cours Développement informatique II | Évalue le cahier des charges et le projet |
+## 2. Description générale
 
-**Grandes lignes du projet.** 
-Les professeurs créent des paquets de cartes (mot ou expression d'un côté, traduction de l'autre) et les assignent à leurs groupes. Les élèves révisent chez eux, sur un site web. L'outil leur indique chaque jour les cartes à revoir selon le principe de la répétition espacée, avec cinq boîtes de Leitner. Le professeur peut fixer une date d'examen, et l'outil prévient l'élève s'il n'a pas vu toutes les cartes une semaine avant.
+### 2.1. Vue d'ensemble du produit et de son environnement
 
-## 1.3. Objectifs du projet
+Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser chez eux sur leur ordinateur, pas encore sur le téléphone. La liste des élèves, des professeurs et des groupes existe dans un fichier Excel qu'on doit reprendre. Aucun lien avec le site, qui ne sert que de vitrine. Et les élèves seront prévenus par e-mail.
 
-| ID | Objectif | Mesure |
-| --- | --- | --- |
-| O-1 | Aider les élèves à mémoriser durablement leur vocabulaire grâce à la répétition espacée | 100 % des révisions planifiées selon les intervalles des boîtes définis en RM-01 et RM-03 |
-| O-2 | Donner à chaque élève, chaque jour, la liste des cartes à revoir sans qu'il ait à s'organiser | Chaque connexion propose les cartes dont la révision est due |
-| O-3 | Éviter que les élèves soient pris au dépourvu avant un examen | Une alerte est émise pour 100 % des élèves n'ayant pas vu toutes les cartes 7 jours avant la date d'examen (RM-10) |
-| O-4 | Fournir un outil propre, spécifique à l'école | 0 publicité, 0 abonnement, 0 transmission de données à des tiers (ENF-04) |
-| O-5 | Respecter la vie privée des élèves et des professeurs | Chaque rôle n'accède qu'aux données prévues (RM-13, ENF-02) |
+### 2.2. Profils utilisateurs
 
-**Plus-value.** 
-Les élèves disposent d'un outil adapté à leur cours. Les professeurs réutilisent leurs propres listes de vocabulaire. L'école garde le contrôle de ses données. 
+- **Élève :** il se connectera à l'application et recevra ses 20 cartes du jour pour faire évoluer son vocabulaire. Il aura une progression personnalisée, à son rythme.
+- **Professeur :** il aura accès à la progression de l'élève, mais ne pourra voir ni la durée ni l'heure des révisions. Il pourra seulement voir la progression de l'élève, et uniquement si celui-ci accepte de la partager.
+- **Administrateur :** c'est Mme López elle-même, avec peut-être un collègue si elle est débordée. Il crée les comptes des élèves et des professeurs, gère les groupes et importe les fichiers Excel ; elle insiste sur ce point, car sans import, les collègues ne suivront pas. Il ne corrige pas les cartes : chaque professeur corrige les siennes.
 
-
-**Risques en cas de non-réalisation.** 
-Les élèves continuent d'oublier le vocabulaire ou se tournent vers des applications commerciales, avec les inconvénients cités plus haut. L'alternative actuelle est la révision avec des cartes en carton, sans suivi ni rappel.
-
-# 2. Description générale
-
-## 2.1. Vue d'ensemble du produit et de son environnement
-
-Le produit est un site web de révision par flashcards. Les élèves l'utiliseront surtout sur ordinateur, à la maison ou à l'école. La cliente a confirmé qu'un site web était la solution la plus simple pour tout le monde.
-
-## 2.2. Profils utilisateurs (acteurs)
-
-| Acteur | Description | Attentes | Particularités |
-| --- | --- | --- | --- |
-| Élève | Adulte, niveau A1 à C1, dans un ou plusieurs groupes | Savoir chaque jour quelles cartes revoir, réviser simplement, voir sa progression s'il le souhaite | Niveau informatique non précisé (QO-16). Utilise surtout un ordinateur. Sensible à la vie privée. |
-| Professeur | Enseignant de l'école, responsable de ses groupes | Créer et modifier ses paquets, les assigner à ses groupes, fixer une date d'examen, créer les comptes de ses élèves | Pas informaticien. Veut garder sa liberté pédagogique. |
-| Administrateur | Personne de confiance chargée de corriger les erreurs techniques | Pouvoir vérifier et corriger les contenus et les comptes | Ne doit pas voir les révisions des élèves ni leurs données personnelles (RM-13). Personne à désigner (QO-07). |
-
-## 2.3. Périmètre
+### 2.3. Périmètre
 
 **Inclus :**
 
-- connexion sécurisée par identifiant et mot de passe ;
-- gestion des comptes élèves et des groupes par les professeurs ;
-- création et gestion de paquets de cartes (recto, verso, phrase d'exemple facultative) ;
-- révision selon le système de cinq boîtes de Leitner, dans un ou deux sens selon le paquet ;
-- assignation d'un paquet à un groupe avec une date d'examen et alerte ;
-- copie d'un paquet d'un collègue ;
-- profil administrateur.
+- La révision du vocabulaire par les élèves, sur ordinateur, sous forme de flashcards selon le principe de la répétition espacée (boîtes de Leitner).
+- La création, la modification et le retrait de cartes par les professeurs, ainsi que l'assignation d'un paquet de cartes à un groupe avec la date de l'examen.
+- L'avertissement par e-mail de l'élève qui n'a pas vu toutes les cartes d'un paquet au moins une semaine avant l'examen.
+- La consultation par le professeur de la progression de ses élèves (pourcentage de cartes maîtrisées par élève, cartes ratées par l'ensemble du groupe), uniquement si l'élève accepte de la partager.
+- La gestion des comptes des élèves et des professeurs et des groupes par l'administrateur, dont l'import des fichiers Excel existants.
 
-**Exclus (validés par la cliente pendant l'entretien du 15/10/2026) :**
+**Exclu :**
 
-- QCM, examen ou note : la révision reste une auto-évaluation par l'élève ;
-- gamification (badges, médailles, classements) ;
-- inscription libre : seuls les professeurs créent les comptes ;
-- publicité, abonnement et revente de données.
-
-**Exclus provisoirement:**
-
-- mode hors ligne : la cliente n'a pas exprimé de besoin et nous laisse décider ;
-- application mobile native : la cliente indique que l'école n'a pas les moyens de développer plus qu'un site web .
+- L'utilisation sur téléphone (pas prévue pour l'instant).
+- Les QCM ou toute évaluation notée : l'élève s'auto-évalue.
+- La gamification (badges, médailles, classements).
+- La publicité, les abonnements et la revente de données.
+- Le suivi de l'heure et de la durée des révisions.
+- Tout lien avec le site web vitrine de l'école.
+- La correction des cartes par l'administrateur : chaque professeur gère ses propres cartes.
 
 
 ## 2.4. Règles métier
@@ -651,10 +617,11 @@ Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec
 
 Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
 
-# 10. Glossaire
+## 10. Glossaire
 
-Les termes métier et les abréviations utilisés dans le document, avec leur définition.
-
+| Terme | Définition |
+| ----- | ---------- |
+| ...   | ...        |
 # Annexes
 
 Maquettes détaillées, exemples de données, schémas, comptes rendus ou transcripts des échanges avec le client, ...
