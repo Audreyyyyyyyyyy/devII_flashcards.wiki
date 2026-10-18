@@ -85,10 +85,10 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
-- *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
+- *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’administrateur*
 - *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
 - *RM-05 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
-- *RM-06 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
+- *RM-06 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit dans la boite 2.*
 - *RM-07 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
 - *RM-08 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
 - *RM-09 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
@@ -108,7 +108,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 ***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Professeur, Admin* | *F-02* |
+ | *Créer* | *Admin* | *F-02* |
  | *Consulter* | *Eleve, professeur, admin* | *F-01* |
  
 
@@ -124,7 +124,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
  | --- | --- | --- |
  | *Créer* | *Admin* | *F-03* |
  | *Consulter* | *professeur, admin* | *F-* |
- | *Modifier* | *Professeur* | *F-04* |
+ | *Modifier* | *admin* | *F-04* |
  | *-* | *-* | *-* |
 
 
@@ -152,9 +152,9 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 | ID | Fonctionnalité | Acteur(s) | Priorité |
 | --- | --- | --- | --- |
 | F-01 | Se connecter | Tous | Indispensable |
-| F-02 | Gérer les comptes élèves | Professeur | Indispensable |
-| F-03 | Importer les élèves et les groupes depuis un fichier | Professeur | Souhaitable |
-| F-04 | Gérer les groupes | Professeur | Indispensable |
+| F-02 | Gérer les comptes élèves | administrateur | Indispensable |
+| F-03 | Importer les élèves et les groupes depuis un fichier | administrateur| Souhaitable |
+| F-04 | Gérer les groupes | administrateur| Indispensable |
 | F-05 | Gérer les paquets et les cartes | Professeur | Indispensable |
 | F-06 | Assigner un paquet à un groupe | Professeur | Indispensable |
 | F-07 | Réviser les cartes du jour | Élève | Indispensable |
@@ -219,12 +219,12 @@ L'administrateur crée les comptes des élèves, car il n'y a pas d'inscription 
 
 - EF-02.1 L'administrateur peut créer un compte élève en indiquant son nom et son prénom (D-01, RM-11).
 - EF-02.2 Le système refuse la création d'un compte si le nom ou le prénom est vide.
-- EF-02.3 L'administrateur peut désactiver le compte d'un élève de l'un de ses groupes (D-01).
+- EF-02.3 L'administrateur peut désactiver le compte d'un élève de l'un des groupes (D-01).
 - EF-02.4 Le système refuse la connexion à un compte désactivé.
 
 #### Critères d'acceptation
 
-- EF-02.1 : L'administrateur crée le compte « Dupont Marie » : le compte apparaît dans la liste de ses élèves.
+- EF-02.1 : L'administrateur crée le compte « Dupont Marie » : le compte apparaît dans la liste des élèves.
 - EF-02.2 : L'administrateur valide le formulaire avec le prénom vide : le compte n'est pas créé et un message indique le champ manquant.
 - EF-02.3 : L'administrateur désactive le compte d'un élève de son groupe : le compte est marqué comme désactivé et reste dans l'historique du groupe.
 - EF-02.4 : Un élève dont le compte est désactivé tente de se connecter : la connexion est refusée.
@@ -244,7 +244,7 @@ L'administrateur crée les comptes des élèves, car il n'y a pas d'inscription 
 
 #### Description
 
-L'école possède déjà un fichier Excel avec les noms des élèves et leurs groupes. Le professeur pourrait reprendre ces informations au lieu de les saisir une à une. La faisabilité et la structure du fichier ne sont pas encore connues (QO-12).
+L'école possède déjà un fichier Excel avec les noms des élèves et leurs groupes. L' administrateur pourrait reprendre ces informations au lieu de les saisir une à une. La faisabilité et la structure du fichier ne sont pas encore connues (QO-12).
 
 #### Exigences
 
@@ -275,8 +275,8 @@ L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses él
 #### Exigences
 
 - EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-02, RM-12).
-- EF-04.2 L'administrateur peut ajouter un élève à un de ses groupes.
-- EF-04.3 L'administrateur peut retirer un élève d'un de ses groupes.
+- EF-04.2 L'administrateur peut ajouter un élève à un des groupes.
+- EF-04.3 L'administrateur peut retirer un élève d'un des groupes.
 - EF-04.4 Le système permet qu'un même élève appartienne à plusieurs groupes (RM-12).
 - EF-04.5 Le système n'affiche au professeur que les groupes dont il est responsable (RM-13).
 
