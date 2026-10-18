@@ -87,19 +87,19 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
 - *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
 - *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
-- *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
-- *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
-- *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
-- *RM-09 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
-- *RM-10 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
-- *RM-11 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
-- *RM-12 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
-- *RM-13 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
-- *RM-14 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
-- *RM-15 : Un professeur peut copier le paquet d'un collègue. L'original n'est pas modifié et le nom de l'auteur d'origine est conservé.*
-- *RM-16 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
-- *RM-17 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
-- *RM-18 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
+- *RM-05 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
+- *RM-06 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
+- *RM-07 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
+- *RM-08 : Un élève reçoit au maximum 20 nouvelles cartes par jour.*
+- *RM-09 : Si l'élève ne révise pas pendant plusieurs jours, les cartes en retard s'accumulent. Il les retrouve à son retour, sans pénalité.*
+- *RM-10 : Le professeur choisit, par paquet, si les cartes se révisent dans un sens ou dans les deux. Chaque sens a son propre suivi de progression.*
+- *RM-11 : L'élève s'auto-évalue : il n'y a ni QCM ni vérification de ses réponses.*
+- *RM-12 : Le professeur assigne un paquet à un groupe avec une date d'examen. Si un élève n'a pas vu toutes les cartes au moins une semaine avant cette date, le système doit le prévenir.*
+- *RM-13 : Le professeur peut ajouter et retirer des cartes de ses paquets quand il le souhaite, et garde le contrôle de ses paquets.*
+- *RM-14 : Un professeur peut copier le paquet d'un collègue. L'original n'est pas modifié et le nom de l'auteur d'origine est conservé.*
+- *RM-15 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
+- *RM-16 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
+- *RM-17 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
 
 ## 2.5. Données
 
@@ -213,7 +213,7 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 #### Description
 
-Le professeur crée les comptes de ses élèves, car il n'y a pas d'inscription libre (RM-11). Il peut aussi désactiver un compte, par exemple quand un élève quitte l'école.
+L'administrateur crée les comptes des élèves, car il n'y a pas d'inscription libre (RM-11). Il peut aussi désactiver un compte, par exemple quand un élève quitte l'école.
 
 #### Exigences
 
@@ -239,7 +239,7 @@ Le professeur crée les comptes de ses élèves, car il n'y a pas d'inscription 
 
 ### F-03 — Importer les élèves et les groupes depuis un fichier
 
-**Acteur(s) :** professeur
+**Acteur(s) :** administrateur
 **Priorité :** souhaitable
 
 #### Description
@@ -248,9 +248,9 @@ L'école possède déjà un fichier Excel avec les noms des élèves et leurs gr
 
 #### Exigences
 
-- EF-03.1 Le professeur peut fournir au système un fichier contenant des élèves et leurs groupes (D-01, D-02).
+- EF-03.1 L'administrateur peut fournir au système un fichier contenant des élèves et leurs groupes (D-01, D-02).
 - EF-03.2 Le système crée les comptes et les groupes décrits dans le fichier.
-- EF-03.3 Le système signale au professeur les lignes du fichier qui n'ont pas pu être reprises.
+- EF-03.3 Le système signale a administrateur les lignes du fichier qui n'ont pas pu être reprises.
 
 #### Critères d'acceptation
 
@@ -265,26 +265,26 @@ L'école possède déjà un fichier Excel avec les noms des élèves et leurs gr
 
 ### F-04 — Gérer les groupes
 
-**Acteur(s) :** professeur
+**Acteur(s) :** administrateur
 **Priorité :** indispensable
 
 #### Description
 
-Le professeur crée ses groupes (une langue et un niveau) et y ajoute ses élèves. Un élève peut appartenir à plusieurs groupes (RM-12).
+L'administrateur crée ses groupes (une langue et un niveau) et y ajoute ses élèves. Un élève peut appartenir à plusieurs groupes (RM-12).
 
 #### Exigences
 
-- EF-04.1 Le professeur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-02, RM-12).
-- EF-04.2 Le professeur peut ajouter un élève à un de ses groupes.
-- EF-04.3 Le professeur peut retirer un élève d'un de ses groupes.
+- EF-04.1 L'administrateur peut créer un groupe en indiquant une langue et un niveau de A1 à C1 (D-02, RM-12).
+- EF-04.2 L'administrateur peut ajouter un élève à un de ses groupes.
+- EF-04.3 L'administrateur peut retirer un élève d'un de ses groupes.
 - EF-04.4 Le système permet qu'un même élève appartienne à plusieurs groupes (RM-12).
 - EF-04.5 Le système n'affiche au professeur que les groupes dont il est responsable (RM-13).
 
 #### Critères d'acceptation
 
-- EF-04.1 : Le professeur crée le groupe « Espagnol B1 » : il apparaît dans sa liste de groupes.
-- EF-04.2 : Le professeur ajoute l'élève « Dupont Marie » au groupe « Espagnol B1 » : elle apparaît dans la liste des membres.
-- EF-04.3 : Le professeur retire un élève du groupe : l'élève n'apparaît plus dans la liste des membres.
+- EF-04.1 : L'administrateur crée le groupe « Espagnol B1 » : il apparaît dans sa liste de groupes.
+- EF-04.2 : L'administrateur ajoute l'élève « Dupont Marie » au groupe « Espagnol B1 » : elle apparaît dans la liste des membres.
+- EF-04.3 : L'administrateur retire un élève du groupe : l'élève n'apparaît plus dans la liste des membres.
 - EF-04.4 : L'élève « Dupont Marie » est ajoutée à « Espagnol B1 » (lundi) puis à « Italien A2 » (jeudi) : elle figure dans les deux groupes.
 - EF-04.5 : Deux professeurs ont chacun un groupe : chacun ne voit que son propre groupe.
 
