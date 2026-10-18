@@ -188,8 +188,18 @@ Pour chaque donnée, préciser :
  | --- | --- | --- |
  | *Créer* | *Admin* | *F-xx* |
  | *Consulter* | *professeur, admin* | *F-xx* |
+ | *Modifier* | *Professeur* | *F-xx* |
  | *-* | *-* | *-* |
- | *-* | *-* | *-* |
+
+***D-04 Paquet***  *Contenu : nom, thème, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
+ | *Opération* | *Acteur* | *Fonctionnalité* |
+ | --- | --- | --- |
+ | *Créer* | *Professeur* | *F-xx* |
+ | *Consulter* | *Elève, professeur, admin* | *F-xx* |
+ | *Copier* | *Professeur* | *F-xx* |
+ | *Modifier* | *Professeur* | *F-xx* |
+
+
 
 
 
