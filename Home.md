@@ -17,7 +17,7 @@ type: note
 
 | Version | Date       | Modification         | Usage IA                   |
 | ------- | ---------- | -------------------- | -------------------------- |
-| V1      | 18/10/2026 | Création du document | Mise en forme/Mise en page et pistes |
+| V1      | 18/10/2026 | Création du document | Mise en forme/Mise en page et aides pour le 1.3 et 2.3 |
 
 **Validation par le client :** En attente de validation
 
