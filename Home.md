@@ -1,10 +1,4 @@
 ---
-creation-date: 2026-09-25
-parent: "[[Dev II]]"
-type: note
----
-# Template — Cahier des charges
-
 
 # Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
 > **Note :** les sections Informations générales, 1 (Contexte)  2.1 à 2.3 (Description générale)  et 10 (glossaire) ont été rédigées par Da Silva Marques Lukas.
@@ -93,7 +87,6 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
 - *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
 - *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
-- *RM-05 : Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». C'est le système qui déplace la carte : « je savais » la fait avancer d'une boîte, « j'ai hésité » la laisse dans sa boîte, « je ne savais pas » la renvoie en boîte 1.*
 - *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
 - *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
 - *RM-08 : Pendant la révision, les cartes ne sont pas triées par thème, elles sont mélangées.*
@@ -126,7 +119,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
  | *Consulter* | *professeur, admin* | *F-01* |
 
 
-***D-03 groupe***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
+***D-03 groupe***  *Contenu : langue, niveau, professeur, élèves.  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Admin* | *F-03* |
@@ -135,7 +128,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
  | *-* | *-* | *-* |
 
 
-***D-04 Paquet***  *Contenu : nom, thème, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
+***D-04 Paquet***  *Contenu : nom, langue, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Professeur* | *F-05* |
@@ -144,7 +137,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
  | *Modifier* | *Professeur* | *F-05/f-06* |
 
 
-***D-05 Carte***  *Contenu : nom, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
+***D-05 Carte***  *Contenu : recto, verso, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Professeur* | *F-05* |
@@ -215,7 +208,7 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 ### F-02 — Gérer les comptes élèves
 
-**Acteur(s) :** professeur
+**Acteur(s) :** administrateur
 **Priorité :** indispensable
 
 #### Description
@@ -224,9 +217,9 @@ Le professeur crée les comptes de ses élèves, car il n'y a pas d'inscription 
 
 #### Exigences
 
-- EF-02.1 Le professeur peut créer un compte élève en indiquant son nom et son prénom (D-01, RM-11).
+- EF-02.1 L'administrateur peut créer un compte élève en indiquant son nom et son prénom (D-01, RM-11).
 - EF-02.2 Le système refuse la création d'un compte si le nom ou le prénom est vide.
-- EF-02.3 Le professeur peut désactiver le compte d'un élève de l'un de ses groupes (D-01).
+- EF-02.3 L'administrateur peut désactiver le compte d'un élève de l'un de ses groupes (D-01).
 - EF-02.4 Le système refuse la connexion à un compte désactivé.
 
 #### Critères d'acceptation
