@@ -75,10 +75,15 @@ Les exclusions doivent avoir été validées avec le client.
 ## 2.4. Règles métier
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
-- *RM-xx : Un employé a droit à 25 jours de congé par an.*
-- *RM-xx : Une réservation peut être annulée sans frais jusqu'à 24h à l'avance.*
-- *RM-xx : Les enfants de moins de 12 ans voyagent gratuitement.*
-
+- *RM-02 : Un élève peut appartenir à plusieurs groupes.*
+- *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
+- *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).
+• *
+- *RM-## : *
+- *RM-## : *
+- *RM-## : *
+- *RM-## : *
+- *RM-## : *
 Où placer une règle métier ?
 
 - Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
