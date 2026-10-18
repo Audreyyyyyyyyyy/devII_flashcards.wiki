@@ -2,6 +2,7 @@
 
 # Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
 > **Note :** les sections Informations générales, 1 (Contexte)  2.1 à 2.3 (Description générale)  et 10 (glossaire) ont été rédigées par Da Silva Marques Lukas.
+> les sections 2.4, 2.5 et quelque modification de cohérance on été rédigées par Marchal Brian 
 
 ## Informations générales
 
@@ -78,10 +79,6 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
 
 ## 2.4. Règles métier
 
-Rédigé par Marchal Brian.
-
-L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
-
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
@@ -100,6 +97,10 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 - *RM-15 : Le professeur ne voit que les informations liées à son cours. L'administrateur a accès aux cours et aux profils pour corriger les erreurs, mais jamais aux données personnelles ni au détail des révisions des élèves.*
 - *RM-16 : Le professeur voit, par élève, le pourcentage de cartes maîtrisées et, par groupe, les cartes que tout le monde rate. Il ne voit jamais l'heure ni la durée des révisions. L'élève doit accepter de partager sa progression avec son professeur.*
 - *RM-17 : L'élève peut consulter ses boîtes s'il le souhaite, mais ce n'est pas obligatoire.*
+- *RM-18 : Après avoir retourné une carte, l’élève choisit « je savais », « j’ai hésité » ou « je ne savais pas ». C’est le système qui déplace la carte :
+« je savais » la fait avancer d’une boîte. Réussie en boîte 5, elle devient maîtrisée (voir RM-05) ;
+« j’ai hésité » la laisse dans sa boîte ;
+« je ne savais pas » la renvoie en boîte 1.*
 
 ## 2.5. Données
 
@@ -168,7 +169,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 
 **Fonctionnalités du MVP :** F-01 (se connecter), F-02 (gérer les comptes élèves), F-04 (gérer les groupes), F-05 (gérer les paquets et les cartes), F-06 (assigner un paquet à un groupe) et F-07 (réviser les cartes du jour).
 
-**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un administrateur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-01 à RM-09) répondent à ce qu'elle attend.
+**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un administrateur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-04 à RM-09) répondent à ce qu'elle attend.
 
 ---
 
