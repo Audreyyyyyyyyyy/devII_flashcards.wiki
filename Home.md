@@ -144,28 +144,7 @@ L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 
 ## 2.5. Données
 
-Cette section est le référentiel des informations gérées par le système. Chaque donnée est décrite **une seule fois** ici ; les fonctionnalités y font ensuite référence.
 
-On décrit les informations telles que le client les voit, pas leur stockage technique : pas de tables, de types SQL ni de choix de base de données (cela relève de la conception).
-
-Pour chaque donnée, préciser :
-
-- son contenu (les informations qui la composent) et les règles qui s'y appliquent (unicité, champs facultatifs, formats) ;
-- les volumes attendus ;
-- son origine : saisie dans le système, ou reprise de données existantes (ex : un fichier Excel du client à importer) ;
-- sa durée de conservation et son niveau de confidentialité ;
-- les opérations permises : quel acteur, par quelle fonctionnalité. Nommez les opérations en termes métier : on *annule* une réservation, on *désactive* un compte, on *anonymise* des données personnelles... plutôt que de les « supprimer ».
-
-*Exemple :*
-
-> ***D-02 Rendez-vous*** *Contenu : date, heure, type de rendez-vous (voir RM-05),patient  concerné (D-01).* *Volume : environ 30 rendez-vous par jour.* *Conservation : 5 ans (obligation légale du cabinet médical).*
-> 
-> | *Opération* | *Acteur* | *Fonctionnalité* |
-> | --- | --- | --- |
-> | *Créer* | *Patient, secrétariat* | *F-01, F-04* |
-> | *Consulter* | *Patient (ses rendez-vous), médecin, secrétariat* | *F-02, F-03* |
-> | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
-> | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
 
 ***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
  | *Opération* | *Acteur* | *Fonctionnalité* |
@@ -189,6 +168,7 @@ Pour chaque donnée, préciser :
  | *Modifier* | *Professeur* | *F-04* |
  | *-* | *-* | *-* |
 
+
 ***D-04 Paquet***  *Contenu : nom, thème, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
@@ -196,6 +176,7 @@ Pour chaque donnée, préciser :
  | *Consulter* | *Elève, professeur, admin* | *F-xx* |
  | *Copier* | *Professeur* | *F-11* |
  | *Modifier* | *Professeur* | *F-05/f-06* |
+
 
 ***D-05 Carte***  *Contenu : nom, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
  | *Opération* | *Acteur* | *Fonctionnalité* |
