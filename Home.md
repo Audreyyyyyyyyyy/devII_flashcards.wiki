@@ -74,11 +74,7 @@ Les exclusions doivent avoir été validées avec le client.
 
 ## 2.4. Règles métier
 
-Les règles métier sont les informations relatives au domaine du projet, qui devront être respectées par la solution.
-
-*Exemples :*
-
-- *RM-xx : Une période de cours dure 60 minutes.*
+- *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-xx : Un employé a droit à 25 jours de congé par an.*
 - *RM-xx : Une réservation peut être annulée sans frais jusqu'à 24h à l'avance.*
 - *RM-xx : Les enfants de moins de 12 ans voyagent gratuitement.*
