@@ -581,9 +581,14 @@ Indiquez ici les éléments qui sont imposés dans le projet : des contraintes i
 
 Attention : une technologie ne figure ici que si elle est **réellement imposée** par le client ou par l'environnement. Sinon, c'est un choix de conception, qui n'a pas sa place dans le cahier des charges.
 
+
 # 5. Budget
 
-Quel est le budget (éventuellement en heures de travail) prévu pour ce projet ?
+Le projet est réalisé par des étudiants dans le cadre du cours Développement informatique II. Aucune facturation n'est prévue entre l'équipe et l'école.
+
+La cliente ne connaît pas le budget exact de l'école, mais précise que celle-ci ne peut pas se permettre d'abonnements coûteux ni de licences par élève.
+
+Le nombre d'heures de travail de l'équipe n'est pas encore déterminé .
 
 # 6. Livrables et planning
 
