@@ -188,6 +188,32 @@ Pour chaque donnée, préciser :
 > | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
 > | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
 
+***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
+ | *Opération* | *Acteur* | *Fonctionnalité* |
+ | --- | --- | --- |
+ | *Créer* | *Professeur, Admin* | *F-xx* |
+ | *Consulter* | *Eleve, professeur, admin* | *F-xx* |
+ | *-* | *-* | *-* |
+ | *-* | *-* | *-* |
+
+***D-02 professeur***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
+ | *Opération* | *Acteur* | *Fonctionnalité* |
+ | --- | --- | --- |
+ | *Créer* | *Admin* | *F-xx* |
+ | *Consulter* | *professeur, admin* | *F-xx* |
+ | *-* | *-* | *-* |
+ | *-* | *-* | *-* |
+
+***D-03 groupe***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
+ | *Opération* | *Acteur* | *Fonctionnalité* |
+ | --- | --- | --- |
+ | *Créer* | *Admin* | *F-xx* |
+ | *Consulter* | *professeur, admin* | *F-xx* |
+ | *-* | *-* | *-* |
+ | *-* | *-* | *-* |
+
+
+
 # 3. Exigences
 
 Une exigence est une condition **précise et vérifiable** que le système doit satisfaire. Elle répond soit à un besoin fonctionnel (ce que le système fait), soit à un autre impératif (la manière dont il fonctionne : performances, fiabilité, ...).
