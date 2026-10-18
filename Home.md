@@ -584,33 +584,84 @@ Le nombre d'heures de travail de l'équipe n'est pas encore déterminé .
 
 ## 6.1. Livrables
 
-Ce qui sera remis au client : application, code source, documentation utilisateur, package installable, ...
+Seront remis au client :
+ 
+| # | Livrable | Description |
+|---|---|---|
+| L1 | Cahier des charges validé | Le présent document, approuvé par le client |
+| L2 | Maquettes | Aperçu des écrans principaux avant développement |
+| L3 | MVP | Première version utilisable : création de fiches, révision avec répétition espacée |
+| L4 | Application finale | Version complète, installable ou accessible en ligne **[à confirmer]** |
+| L5 | Guide utilisateur | Document simple pour les élèves et les professeurs |
 
 ## 6.2. Échéances
 
-Les différentes échéances intermédiaires et finales du projet, sous forme d'un calendrier ou d'un diagramme de type Gantt.
+Planning en semaines du quadrimestre :
+ 
+| Semaine | Jalon |
+|---|---|
+| S1 – S3 | Analyse, rédaction et validation du cahier des charges (L1) |
+| S4 – S5 | Conception et maquettes (L2) |
+| S6 – S8 | Développement du MVP |
+| **S8** | **Livraison du MVP (L3)** |
+| S9 – S11 | Fonctionnalités complémentaires, tests |
+| S12 | Corrections finales, documentation (L5, L6, L7) |
+| **S13** | **Livraison finale (L4)** |
+ 
+```mermaid
+gantt
+    title Planning du projet
+    dateFormat  X
+    axisFormat S%s
+    section Analyse
+    Cahier des charges        :a1, 1, 3w
+    section Conception
+    Maquettes                 :a2, after a1, 2w
+    section Développement
+    MVP                       :a3, after a2, 3w
+    Version finale            :a4, after a3, 3w
+    section Clôture
+    Corrections et docs       :a5, after a4, 1w
+    Livraison finale          :milestone, after a5, 0d
+```
 
 ## 6.3. Retours vers le client
 
-Les moments prévus pour les démos et les échanges avec le client afin d'obtenir son feedback.
+| Moment | Objet | Format |
+|---|---|---|
+| Fin S3 | Validation du cahier des charges | Échange écrit / réunion |
+| Fin S5 | Présentation des maquettes | Démo + retours du client |
+| S8 | Démo du MVP | Démo + test par le client |
+| S11 | Démo de la version quasi finale | Démo + liste de corrections |
+| S13 | Remise finale | Démo + recette (section 7) |
+ 
+Entre ces moments, le client peut être contacté pour des questions ponctuelles
 
 # 7. Validation du projet
 
-Sur quelles bases le client acceptera-t-il la livraison ?
+**Qui valide ?** le directrice**, éventuellement accompagné de quelques professeurs ou élèves testeurs.
+ 
+**Quand ?**
+ 
+- **MVP (S8)** : validation des fonctionnalités essentielles.
+- **Version intermédiaire (S11)** : validation partielle, liste de corrections.
+- **Version finale (S13)** : recette complète.
+**Sur quelle base ?** Les critères d'acceptation définis pour chaque exigence en section 3 du présent document. Une exigence est acceptée lorsque tous ses critères sont vérifiés lors de la démo.
+ 
+**Signalement des anomalies :** chaque anomalie est notée dans un tableau partagé (ou via les *issues* du dépôt Git),
 
-- Qui effectue la validation (recette), et à quel(s) moment(s) (MVP, versions intermédiaires, version finale) ?
-- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) 
-- Comment les anomalies sont-elles signalées et suivies ? Elles doivent citer l'identifiant de l'exigence concernée (ex : EF-01.3).
 
 # 8. Maintenance *(optionnel)*
 
-Qui corrige les anomalies après la livraison, et pendant combien de temps ? Comment le client demande-t-il des évolutions ? Comment cela est-il facturé? 
+A voir, réponse pas claire  
 
 # 9. Questions ouvertes
 
-Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec le client. Pour chaque question : à qui la poser, et quelles parties du document seront impactées par la réponse.
-
-Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
+| # | Question | À qui | Sections impactées |
+|---|---|---|---|
+| Q1 | L'école peut-elle prendre en charge d'éventuels petits frais (hébergement en ligne) ou faut-il une solution 100 % gratuite ? | Client | 5, 6.1 |
+| Q3 | Souhaitez-vous que quelqu'un s'occupe de l'application après la fin du projet ? | Client | 8 |
+| Q3 | Combien d'heures chaque membre doit-il consacrer au projet ? | Professeur | 5 |
 
 ## 10. Glossaire
 
