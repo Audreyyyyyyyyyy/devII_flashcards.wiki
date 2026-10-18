@@ -118,6 +118,9 @@ Le produit est un site web de révision par flashcards. Les élèves l'utilisero
 
 ## 2.4. Règles métier
 
+Rédigé par Marchal Brian.
+
+L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.
 
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
