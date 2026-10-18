@@ -122,6 +122,17 @@ Pour chaque donnée, préciser :
 > | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
 > | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
 
+
+
+>***D-01 éleve *** *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut. 
+> | *Opération* | *Acteur* | *Fonctionnalité* |
+> | --- | --- | --- |
+| *Créer* | *Professeur, Admin* | *-* |
+> | *Consulter* | *Eleve, professeur, admin* | *-* |
+> | *-* | *-* | *-* |
+> | *-* | *— * | *—* |
+
+
 # 3. Exigences
 
 Une exigence est une condition **précise et vérifiable** que le système doit satisfaire. Elle répond soit à un besoin fonctionnel (ce que le système fait), soit à un autre impératif (la manière dont il fonctionne : performances, fiabilité, ...).
