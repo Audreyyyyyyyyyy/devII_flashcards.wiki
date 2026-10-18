@@ -77,8 +77,7 @@ Les exclusions doivent avoir été validées avec le client.
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
 - *RM-03 : Il n’y a pas d’inscription libre : les comptes sont créés par l’école*
-- *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).
-• *
+- *RM-04 : Le système utilise 5 boîtes de Leitner. Les cartes d'une boîte sont revues après 1, 2, 4, 8 et 16 jours (boîtes 1 à 5).*
 - *RM-05 : Après avoir retourné une carte, l'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas ». C'est le système qui déplace la carte : « je savais » la fait avancer d'une boîte, « j'ai hésité » la laisse dans sa boîte, « je ne savais pas » la renvoie en boîte 1.*
 - *RM-06 : Une carte réussie en boîte 5 est maîtrisée et revue tous les 30 jours.*
 - *RM-07 :  L'élève ne choisit pas les cartes à réviser : le système les propose. Les cartes à revoir passent avant les nouvelles. Une nouvelle carte revient chaque jour jusqu'à ce qu'elle soit maitriser.*
