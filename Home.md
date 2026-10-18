@@ -7,7 +7,7 @@ type: note
 
 
 # Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
-> **Note :** les sections Informations générales, 1 (Contexte) et 2.1 à 2.3 (Description générale) ont été rédigées par Da Silva Marques Lukas.
+> **Note :** les sections Informations générales, 1 (Contexte)  2.1 à 2.3 (Description générale)  et 10 (glossaire) ont été rédigées par Da Silva Marques Lukas.
 
 ## Informations générales
 
