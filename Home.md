@@ -73,8 +73,9 @@ Ce qui est inclus, et ce qui est explicitement exclu. Cet élément est importan
 Les exclusions doivent avoir été validées avec le client.
 
 ## 2.4. Règles métier 
-rédigé par Marchal Brian 
-L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe
+*Rédigé par Marchal Brian.*
+
+*L'ia a été utiliser pour reformuler et corriger les fautes d'orthographe.*
 
 - *RM-01 : Un groupe correspond à une langue (espagnol, anglais, néerlandais, italien ou allemand) et à un niveau (A1 à C1). Chaque professeur a ses propres groupes.*
 - *RM-02 : Un élève peut appartenir à plusieurs groupes.*
