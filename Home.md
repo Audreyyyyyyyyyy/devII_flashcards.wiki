@@ -115,7 +115,7 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Admin* | *F-02* |
- | *Consulter* | *Eleve, professeur, admin* | *F-01* |
+ | *Consulter* | *Eleve, professeur, admin* | *F-01/F-04/F-12* |
  
 
 ***D-02 professeur***  *Contenu : nom, prénom, identifiant, mot de passe, groupe, statut.  
@@ -128,19 +128,19 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
 ***D-03 groupe***  *Contenu : langue, niveau, professeur, élèves.  
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
- | *Créer* | *Admin* | *F-03* |
+ | *Créer* | *Admin* | *F-03/F-04* |
  | *Consulter* | *professeur, admin* | *F-* |
  | *Modifier* | *admin* | *F-04* |
  | *-* | *-* | *-* |
 
 
-***D-04 Paquet***  *Contenu : nom, langue, sens de révision (un sens ou deux, RM-11), auteur d'origine (conservé en cas de copie, RM-15), cartes (D-05). 6  
+***D-04 Paquet***  *Contenu : nom, langue, sens de révision (un sens ou deux, RM-10), auteur d'origine (conservé en cas de copie, RM-14), cartes (D-05).
  | *Opération* | *Acteur* | *Fonctionnalité* |
  | --- | --- | --- |
  | *Créer* | *Professeur* | *F-05* |
  | *Consulter* | *Elève, professeur, admin* | *F-xx* |
  | *Copier* | *Professeur* | *F-11* |
- | *Modifier* | *Professeur* | *F-05/f-06* |
+ | *Modifier* | *Professeur* | *F-05* |
 
 
 ***D-05 Carte***  *Contenu : recto, verso, thème, traduction Origine : fichier Excel (colonnes mot, traduction, exemple, thème) ou saisie à la main. Conservation : à définir.
@@ -159,7 +159,7 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
 | --- | --- | --- | --- |
 | F-01 | Se connecter | Tous | Indispensable |
 | F-02 | Gérer les comptes élèves | administrateur | Indispensable |
-| F-03 | Importer les élèves et les groupes depuis un fichier | administrateur| Souhaitable |
+| F-03 | Importer les élèves et les groupes depuis un fichier | administrateur| Indispensable |
 | F-04 | Gérer les groupes | administrateur| Indispensable |
 | F-05 | Gérer les paquets et les cartes | Professeur | Indispensable |
 | F-06 | Assigner un paquet à un groupe | Professeur | Indispensable |
@@ -174,7 +174,7 @@ Application pour apprendre le vocabulaire en flashcards. Ils vont l'utiliser che
 
 **Fonctionnalités du MVP :** F-01 (se connecter), F-02 (gérer les comptes élèves), F-04 (gérer les groupes), F-05 (gérer les paquets et les cartes), F-06 (assigner un paquet à un groupe) et F-07 (réviser les cartes du jour).
 
-**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un administrateur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-04 à RM-09) répondent à ce qu'elle attend.
+**Justification.** Ces six fonctionnalités forment la chaîne complète du service : un administrateur crée un compte, un groupe et un paquet, l'assigne, puis l'élève révise avec les boîtes de Leitner. C'est le cœur du besoin exprimé par la cliente (révision par répétition espacée), et cela permet une démo complète. Le MVP est rapide à développer car il n'inclut ni l'alerte d'examen (F-09), ni l'import (F-03), ni la consultation de progression (F-08, F-10), ni la copie de paquet (F-11), ni l'administration (F-12). La cliente pourra vérifier très tôt si les règles de révision (RM-04 à RM-09/RM-10/RM-18) répondent à ce qu'elle attend.
 
 ---
 
@@ -192,7 +192,7 @@ Un utilisateur doit pouvoir accéder à ses fonctions personnelles en s'identifi
 
 - EF-01.1 Le système permet à un utilisateur de se connecter avec son identifiant et son mot de passe (D-01/D-02).
 - EF-01.2 Le système refuse la connexion si l'identifiant ou le mot de passe est incorrect.
-- EF-01.3 Le système n'affiche à l'utilisateur que les fonctionnalités liées à son rôle (RM-13).
+- EF-01.3 Le système n'affiche à l'utilisateur que les fonctionnalités liées à son rôle (RM-15).
 - EF-01.4 Le système permet à l'utilisateur de se déconnecter.
 
 #### Critères d'acceptation
@@ -254,7 +254,7 @@ L'école possède déjà un fichier Excel avec les noms des élèves et leurs gr
 
 #### Exigences
 
-- EF-03.1 L'administrateur peut fournir au système un fichier contenant des élèves et leurs groupes (D-01, D-02).
+- EF-03.1 L'administrateur peut fournir au système un fichier contenant des élèves et leurs groupes (D-01, D-03).
 - EF-03.2 Le système crée les comptes et les groupes décrits dans le fichier.
 - EF-03.3 Le système signale a administrateur les lignes du fichier qui n'ont pas pu être reprises.
 
@@ -312,13 +312,13 @@ Le professeur crée des paquets de cartes pour sa langue. Chaque carte contient 
 
 #### Exigences
 
-- EF-05.1 Le professeur peut créer un paquet en indiquant un nom et une langue (D-02).
+- EF-05.1 Le professeur peut créer un paquet en indiquant un nom et une langue (D-04).
 - EF-05.2 Le professeur peut choisir, pour un paquet, une révision dans un seul sens ou dans les deux sens (RM-10).
 - EF-05.3 Le professeur peut ajouter une carte à un paquet en indiquant un recto et un verso (D-05).
 - EF-05.4 Le professeur peut ajouter une phrase d'exemple facultative à une carte (D-05).
 - EF-05.5 Le professeur peut ajouter une carte à un paquet à tout moment (RM-13).
 - EF-05.6 Le professeur peut modifier le contenu d'une carte (D-05).
-- EF-05.7 Le professeur peut retirer une carte d'un paquet (D-04). Les conséquences sur la progression des élèves sont à définir (QO-06).
+- EF-05.7 Le professeur peut retirer une carte d'un paquet (D-05). Les conséquences sur la progression des élèves sont à définir (QO-06).
 - EF-05.8 Le système n'autorise que le professeur propriétaire d'un paquet à le modifier.
 
 #### Critères d'acceptation
@@ -381,14 +381,14 @@ L'élève se connecte et révise les cartes que le système lui propose. Il reto
 
 #### Exigences
 
-- EF-07.1 Le système propose à l'élève les cartes dont la date de révision est atteinte (RM-04, D-06).
+- EF-07.1 Le système propose à l'élève les cartes dont la date de révision est atteinte (RM-04, D-07).
 - EF-07.2 Le système propose les cartes à revoir avant les nouvelles cartes (RM-06).
 - EF-07.3 Le système ne propose pas plus de 20 nouvelles cartes par jour à un élève (RM-08).
 - EF-07.4 Le système propose chaque jour une nouvelle carte tant qu'elle n'est pas apprise (RM-06).
-- EF-07.5 Le système affiche d'abord le recto de la carte (D-04).
+- EF-07.5 Le système affiche d'abord le recto de la carte (D-05).
 - EF-07.6 L'élève peut retourner la carte pour afficher le verso.
 - EF-07.7 Après avoir retourné la carte, l'élève peut choisir « je savais », « j'ai hésité » ou « je ne savais pas » (RM-18).
-- EF-07.8 Le système déplace la carte dans les boîtes selon la réponse de l'élève (RM-18, D-06).
+- EF-07.8 Le système déplace la carte dans les boîtes selon la réponse de l'élève (RM-18, D-07).
 - EF-07.9 Le système fixe la date de prochaine révision selon la boîte de la carte (RM-04/RM-05).
 - EF-07.10 Pour un paquet à deux sens, le système suit la progression de chaque sens séparément (RM-10).
 - EF-07.11 Le système conserve les cartes en retard et les propose à l'élève à son retour (RM-09).
@@ -431,7 +431,7 @@ L'élève peut voir dans quelle boîte se trouvent ses cartes, ce qui l'aide à 
 
 #### Exigences
 
-- EF-08.1 L'élève peut afficher, pour un paquet, le nombre de cartes dans chaque boîte (D-06).
+- EF-08.1 L'élève peut afficher, pour un paquet, le nombre de cartes dans chaque boîte (D-07).
 - EF-08.2 Le système permet de réviser sans consulter l'affichage des boîtes.
 
 #### Critères d'acceptation
@@ -441,7 +441,7 @@ L'élève peut voir dans quelle boîte se trouvent ses cartes, ce qui l'aide à 
 
 #### Données impliquées
 
-- consulte la progression de l'élève (D-06).
+- consulte la progression de l'élève (D-07).
 
 ---
 
@@ -456,8 +456,8 @@ Le professeur peut fixer la date d'examen lors de l'assignation d'un paquet à u
 
 #### Exigences
 
-- EF-09.1 Le professeur peut indiquer une date d'examen lors de l'assignation d'un paquet à un groupe (D-05).
-- EF-09.2 Le système prévient un élève qui, 7 jours avant la date d'examen, n'a pas vu toutes les cartes du paquet (RM-10, D-06).
+- EF-09.1 Le professeur peut indiquer une date d'examen lors de l'assignation d'un paquet à un groupe (D-06).
+- EF-09.2 Le système prévient un élève qui, 7 jours avant la date d'examen, n'a pas vu toutes les cartes du paquet (RM-12, D-07).
 - EF-09.3 Le système n'envoie pas d'alerte à un élève qui a vu toutes les cartes du paquet avant ce délai.
 
 #### Critères d'acceptation
@@ -468,8 +468,8 @@ Le professeur peut fixer la date d'examen lors de l'assignation d'un paquet à u
 
 #### Données impliquées
 
-- crée une assignation avec date d'examen (D-05) ;
-- consulte la progression de l'élève (D-06).
+- crée une assignation avec date d'examen (D-06) ;
+- consulte la progression de l'élève (D-07).
 
 ---
 
@@ -480,11 +480,11 @@ Le professeur peut fixer la date d'examen lors de l'assignation d'un paquet à u
 
 #### Description
 
-Le professeur pourrait suivre la progression des élèves de ses groupes pour ses paquets, sans accéder au reste de leur profil (RM-13). Ce besoin découle de la discussion sur la vie privée ; son contenu exact reste à confirmer (QO-08).
+Le professeur pourrait suivre la progression des élèves de ses groupes pour ses paquets, sans accéder au reste de leur profil (RM-15). Ce besoin découle de la discussion sur la vie privée ; son contenu exact reste à confirmer (QO-08).
 
 #### Exigences
 
-- EF-10.1 Le professeur peut consulter la progression des élèves de ses groupes pour les paquets assignés (D-06).
+- EF-10.1 Le professeur peut consulter la progression des élèves de ses groupes pour les paquets assignés (D-07).
 - EF-10.2 Le système ne montre pas au professeur les informations des élèves qui ne sont pas dans ses groupes (RM-15/RM-16).
 
 #### Critères d'acceptation
@@ -494,7 +494,7 @@ Le professeur pourrait suivre la progression des élèves de ses groupes pour se
 
 #### Données impliquées
 
-- consulte la progression (D-06), les groupes (D-02) et les assignations (D-05).
+- consulte la progression (D-07), les groupes (D-03) et les assignations (D-06).
 
 ---
 
@@ -509,7 +509,7 @@ Un professeur peut reprendre le paquet d'un collègue en en faisant une copie. L
 
 #### Exigences
 
-- EF-11.1 Le professeur peut créer une copie du paquet d'un collègue (D-03).
+- EF-11.1 Le professeur peut créer une copie du paquet d'un collègue (D-04).
 - EF-11.2 Le système laisse l'original inchangé après la copie (RM-14).
 - EF-11.3 Le système conserve et affiche le nom de l'auteur d'origine dans la copie (RM-14).
 
@@ -521,8 +521,8 @@ Un professeur peut reprendre le paquet d'un collègue en en faisant une copie. L
 
 #### Données impliquées
 
-- consulte un paquet (D-03) et ses cartes (D-04) ;
-- crée un paquet (D-03) et des cartes (D-04).
+- consulte un paquet (D-04) et ses cartes (D-05) ;
+- crée un paquet (D-04) et des cartes (D-05).
 
 ---
 
@@ -533,14 +533,14 @@ Un professeur peut reprendre le paquet d'un collègue en en faisant une copie. L
 
 #### Description
 
-L'administrateur vérifie les paquets des cours et corrige les erreurs techniques. Il ne doit pas accéder aux révisions des élèves ni à leurs données personnelles (RM-13).
+L'administrateur vérifie les paquets des cours et corrige les erreurs techniques. Il ne doit pas accéder aux révisions des élèves ni à leurs données personnelles (RM-15).
 
 #### Exigences
 
-- EF-12.1 L'administrateur peut consulter les paquets et les cartes de tous les cours (D-03, D-04).
-- EF-12.2 L'administrateur peut corriger une erreur dans un paquet ou dans une carte (D-03, D-04).
-- EF-12.3 Le système n'affiche pas à l'administrateur la progression de révision des élèves (RM-13, D-06).
-- EF-12.4 Le système n'affiche pas à l'administrateur les données personnelles des élèves (RM-13).
+- EF-12.1 L'administrateur peut consulter les paquets et les cartes de tous les cours (D-04, D-05).
+- EF-12.2 L'administrateur peut corriger une erreur dans un paquet ou dans une carte (D-04, D-05).
+- EF-12.3 Le système n'affiche pas à l'administrateur la progression de révision des élèves (RM-15, D-07).
+- EF-12.4 Le système n'affiche pas à l'administrateur les données personnelles des élèves (RM-15).
 
 #### Critères d'acceptation
 
@@ -551,7 +551,7 @@ L'administrateur vérifie les paquets des cours et corrige les erreurs technique
 
 #### Données impliquées
 
-- consulte et corrige les paquets (D-03) et les cartes (D-04).
+- consulte et corrige les paquets (D-04) et les cartes (D-05).
 
 ---
 ## 3.2. Exigences non fonctionnelles
@@ -561,7 +561,7 @@ Les valeurs chiffrées marquées « proposition » sont des propositions de l'é
 | ID | Exigence | Vérification |
 | --- | --- | --- |
 | ENF-01 | L'accès à toute donnée de compte nécessite un identifiant et un mot de passe. | Tentative d'accès à chaque page sans être connecté : redirection vers la connexion dans 100 % des cas. |
-| ENF-02 | Chaque rôle n'accède qu'aux données prévues par RM-13. | Test de chaque fonctionnalité avec un compte élève, un compte professeur et un compte administrateur. |
+| ENF-02 | Chaque rôle n'accède qu'aux données prévues par RM-15. | Test de chaque fonctionnalité avec un compte élève, un compte professeur et un compte administrateur. |
 | ENF-03 | Aucun mot de passe n'est stocké en clair dans le système. | Inspection du stockage des comptes : aucun mot de passe lisible. |
 | ENF-04 | Le système n'affiche aucune publicité, ne demande aucun abonnement et ne transmet aucune donnée à des tiers. | Parcours de toutes les pages et examen des requêtes sortantes : aucune vers un service tiers. |
 | ENF-05 | Le site est utilisable depuis un ordinateur, sans installation, dans les dernières versions de Chrome, Firefox et Edge (proposition). | Exécution du scénario du MVP dans les trois navigateurs. |
@@ -660,7 +660,7 @@ A voir, réponse pas claire
 | Paquet | Ensemble de cartes créé par un professeur. |
 | Groupe | Ensemble d'élèves qui suivent la même langue au même niveau. |
 | Répétition espacée | Méthode qui fait revoir une information à des intervalles de plus en plus longs pour mieux la mémoriser. |
-| Carte maîtrisée | Carte réussie en boîte 5, revue tous les 30 jours (RM-03). |
+| Carte maîtrisée | Carte réussie en boîte 5, revue tous les 30 jours (RM-05). |
 | Carte en retard | Carte dont la date de révision est dépassée parce que l'élève n'a pas révisé. |
 | Gamification | Utilisation d'éléments de jeu (badges, médailles, classements) dans un outil. Exclue du projet. |
 | CECRL niveaux A1 à C1 | Niveaux de maîtrise d'une langue, de débutant (A1) à avancé (C1). |
