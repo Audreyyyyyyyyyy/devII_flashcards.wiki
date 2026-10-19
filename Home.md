@@ -670,4 +670,5 @@ A voir, réponse pas claire
 | Critère d'acceptation | Condition concrète qui permet de vérifier qu'une exigence est satisfaite. |
 # Annexes
 
-Maquettes détaillées, exemples de données, schémas, comptes rendus ou transcripts des échanges avec le client, ...
+https://oui.ephec.be/channels/e47dabbb-dcc2-43d5-8ec4-5544d455ea23
+@Mme Carmen López
