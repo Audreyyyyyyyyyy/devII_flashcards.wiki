@@ -2,7 +2,7 @@
 
 | Version | Date       | Modification     | Usage IA |
 | ------- | ---------- | ---------------- | -------- |
-| v0.1    | 02/11/2026 | Version initiale | Proceder et indice   |
+| v0.1    | 02/11/2026 | Version initiale | cette fiche et le diagramme de séquence F-06 ont été rédigés par l’IA Claude (Anthropic) sur base du cahier des charges réalisé par notre groupe, faute de temps suite à un oubli de ma part. Je les relirai et les corrigerai moi-même dans une prochaine version.   |
 
 ### Résumé
 
