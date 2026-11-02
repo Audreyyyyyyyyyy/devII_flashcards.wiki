@@ -30,6 +30,8 @@ sequenceDiagram
 
 ## Diagramme de séquence – F-11 - Audrey Ravalison
 
+>## Utilisation de l'IA : Le diagramme a été fait par moi dans draw.io et ensuite vérifié par Claude. Le texte Markdown de cette page a été entièrement rédigé par l'IA.
+
 Ce diagramme montre ce qui se passe quand un professeur copie le paquet d'un collègue (fonctionnalité F-11).
 
 ```mermaid
