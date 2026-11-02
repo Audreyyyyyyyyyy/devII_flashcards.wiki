@@ -28,11 +28,12 @@ sequenceDiagram
 
 
 
-# Diagramme de séquence de F-11 – Copier le paquet d'un collègue
+## Diagramme de séquence – F-11 - Audrey Ravalison
 
-Ce diagramme illustre le scénario de la fonctionnalité F-11 : un professeur copie le paquet d'un collègue. Il montre comment le système lit le paquet original, crée la copie, recopie les cartes une par une, puis affiche le résultat en conservant l'auteur d'origine. Les notes indiquent les exigences du cahier des charges que chaque étape vérifie.
+Ce diagramme montre ce qui se passe quand un professeur copie le paquet d'un collègue (fonctionnalité F-11).
 
 ```mermaid
+%%{init: {"sequence": {"mirrorActors": false}}}%%
 sequenceDiagram
     actor P as Professeur
     participant ui as ui : Interface
@@ -59,6 +60,8 @@ sequenceDiagram
     ui-->>P: affiche le nouveau paquet + auteur d'origine
     Note right of ui: EF-11.3 (RM-14)
 ```
+
+
 
 
 
