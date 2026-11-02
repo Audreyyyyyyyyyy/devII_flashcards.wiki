@@ -1,5 +1,8 @@
 ## Diagramme de séquence F-06 — Da Silva Marques Lukas
 
+> Fait par IA
+
+
 ```mermaid
 sequenceDiagram
     actor P as Professeur
