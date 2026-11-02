@@ -2,7 +2,7 @@
 
 | Version | Date       | Modification     | Usage IA |
 | ------- | ---------- | ---------------- | -------- |
-| v0.1    | 02/11/2026 | Version initiale | ...      |
+| v0.1    | 02/11/2026 | Version initiale | Proceder et indice   |
 
 ### Résumé
 
