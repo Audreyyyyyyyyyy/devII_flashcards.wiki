@@ -60,3 +60,60 @@ sequenceDiagram
     Note right of ui: EF-11.3 (RM-14)
 ```
 
+
+
+
+## Diagramme de séquence F-07 Marchal Brian
+
+>Le diagramme a été corrigé et annoter en format markdown par Claude IA
+
+**Précondition :** l'élève est connecté (F-01).
+
+```mermaid
+sequenceDiagram
+    actor E as Élève
+    participant ui as ui : Interface
+    participant sys as sys : Système
+    participant b as b : Boite
+
+    E->>ui: 1. lance la révision
+    ui->>sys: 2. cartes_du_jour(élève)
+    Note right of sys: EF-07.1 à 07.4 (RM-06)
+    sys-->>ui: 3. liste de cartes
+    ui-->>E: 4. affiche le recto
+    Note left of ui: EF-07.5
+    E->>ui: 5. retourne la carte
+    Note left of ui: EF-07.6
+    E->>ui: 6. choisit sa réponse
+    Note left of ui: EF-07.7 (RM-18)
+    ui->>sys: 7. enregistrer_reponse(carte, réponse)
+
+    alt je savais
+        sys->>b: 8. avancer d'une boîte
+        Note right of b: EF-07.8
+    else j'ai hésité
+        sys->>b: 8. rester dans la boîte
+    else je ne savais pas
+        sys->>b: 8. retour en boîte 1
+    end
+
+    sys->>b: 9. fixer_date_revision()
+    Note right of b: EF-07.9 (RM-04, RM-05)
+    sys-->>ui: 10. carte suivante
+    ui-->>E: 11. affiche la carte suivante
+```
+
+> Les étapes 4 à 11 sont répétées pour chaque carte du jour.
+
+## Références au cahier des charges
+
+| Référence | Contenu |
+|---|---|
+| EF-07.1 à 07.4 | Le système propose les cartes dues, les cartes à revoir avant les nouvelles, 20 nouvelles cartes maximum par jour |
+| EF-07.5 | Le recto s'affiche d'abord |
+| EF-07.6 | L'élève retourne la carte pour voir le verso |
+| EF-07.7 | L'élève choisit « je savais », « j'ai hésité » ou « je ne savais pas » |
+| EF-07.8 | Le système déplace la carte selon la réponse (RM-18) |
+| EF-07.9 | Le système fixe la date de prochaine révision selon la boîte (RM-04, RM-05) |
+
+
