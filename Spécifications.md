@@ -1,6 +1,6 @@
 # Audrey Ravalison
 
-La sélection des cartes du jour (F-07). Il s'agit de choisir quelles cartes l'élève doit réviser quand il se connecte. Voici trois méthodes.
+La sélection des cartes du jour (F-07). L'objectif est de choisir quelles cartes l'élève doit réviser quand il se connecte. Voici trois méthodes.
  
 ---
  
