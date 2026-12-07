@@ -63,7 +63,7 @@ Mise en page réaliser par ChatGpt
 
 | Rubrique | F-07 Réviser les cartes du jour | CdC |
 |---|---|---|
-| acteur | élève | |
+| acteur | élève |F-07 |
 | Précondition | l'élève est connecté | F-01 |
-| Scénario nominal | -1.L'élève a des cartes a réviser -2. il mets si il savais/hésiter/savais pas -3. le système mets la carte dans la bonne boite | Description de F-07 |
-
+| Scénario nominal | 1.L'élève a des cartes a réviser 2. il mets si il savais/hésiter/savais pas 3. le système mets la carte dans la bonne boite | Description de F-07 |
+| Postcondition | Les cartes sont reviser et dans les bonnes boites |  |
