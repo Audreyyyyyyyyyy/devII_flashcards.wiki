@@ -59,6 +59,7 @@ Mise en page réaliser par ChatGpt
 
 <img width="732" height="902" alt="Diagramme Use Case (2)" src="https://github.com/user-attachments/assets/5282a0eb-e6ad-451d-8101-491946d2091c" />
 
+## Fiche Use Case
 
 
 | Rubrique | F-07 Réviser les cartes du jour | CdC |
