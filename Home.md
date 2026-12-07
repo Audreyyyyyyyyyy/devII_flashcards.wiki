@@ -3,7 +3,7 @@
 # Cahier des charges — Flashcards de vocabulaire pour école de langues (Carmen López)
 > **Note :** les sections Informations générales, 1 (Contexte)  2.1 à 2.3 (Description générale)  et 10 (glossaire) ont été rédigées par Da Silva Marques Lukas.
 
-> Les sections 2.4, 2.5 et quelques modifications de cohérence ont été rédigées par Marchal Brian 
+> Les sections 2.4, 2.5 et quelques modifications de cohérence ont été rédigées par Marchal Brian et corrigé par Claude sonnet 5.5  
 
 > Les sections 3.1 , 3.2 , 5 ont été rédigées par Ravalison Audrey 
 
