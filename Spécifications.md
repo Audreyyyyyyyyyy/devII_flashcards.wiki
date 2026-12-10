@@ -115,3 +115,29 @@ def next_review_date(self, box: int, today: date) -> date:
 
 - PRE : la boîte est un nombre entier entre 1 et 5, et today est la date d'aujourd'hui.
 - POST : celle-ci retourne à quel moment la carte sera revue. Ne modifie rien.
+
+---
+## Méthode 2 : promote
+
+**Signature**
+
+```python
+def promote(self) -> None:
+```
+
+**Code** : `if self.box < 5: self.box += 1` (card.py, classe Card)
+
+**Ce que fait la méthode** : quand la carte est connue, elle monte d'une boîte, sauf quand la carte se trouve déjà dans la boîte 5 (RM-18).
+
+**Valeurs d'entrée/sortie**
+
+| Entrée (boîte avant) | Sortie (boîte après) |
+|---|---|
+| boîte 1 | boîte 2 |
+| boîte 4 | boîte 5 |
+| boîte 5 | boîte 5 (reste) |
+
+**Spécification**
+
+- PRE : la carte se trouve bien dans une boîte entre 1 et 5.
+- POST : si la carte se trouvait dans une boîte plus petite que 5, celle-ci monte d'une boîte et si elle se trouve dans la boîte 5, elle ne bouge pas. Elle ne renvoie rien.
