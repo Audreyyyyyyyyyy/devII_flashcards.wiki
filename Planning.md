@@ -8,11 +8,11 @@
 | ID | Tâches | Priorité | Responsable | Échéance | Statut |
 |---|---|---|---|---|---|
 | T1 | Finaliser les diagrammes de séquence (1 par membre) | Haute | Chaque membre | 09/12 | En cours |
-| T2 | Use Case | Haute | tout le groupe | 09/12 | fini |
-| T3 | Finaliser le diagramme de classes | Haute | tout le groupe | 09/12 | À faire |
+| T2 | Use Case | Haute | tout le groupe | 09/12 | fait |
+| T3 | Finaliser le diagramme de classes | Haute | tout le groupe | 09/12 | en cours |
 | T4 | Analyser et revoir le code Python existant selon les diagrammes et le MVP | Haute | tout le groupe | 12/12 | À faire |
-| T5 | Apporter les modifications nécessaires au code | Haute | tout le groupe | 13/12 | À faire |
-| T6 | Rédiger et compléter les spécifications | Haute | Paule, Brian, Lukas | 14/12 | À faire |
+| T5 | Apporter les modifications nécessaires au code | Haute | tout le groupe | 13/12 | en cours |
+| T6 | Rédiger et compléter les spécifications | Haute | Paule, Brian, Lukas | 14/12 | en cours |
 | T7 | Mettre à jour le cahier des charges si nécessaire | Moyenne | tout le groupe | 14/12 | À faire |
 | T8 | Créer et exécuter les tests unitaires | Haute | tout le groupe | 16/12 | À faire |
 | T9 | Corriger les erreurs et vérifier le fonctionnement | Haute | tout le groupe | 16/12 | À faire |
