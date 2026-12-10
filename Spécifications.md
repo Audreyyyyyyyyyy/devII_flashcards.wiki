@@ -83,3 +83,35 @@ def cartes_du_jour(cartes_du_paquet, cartes_vues, date_du_jour):
  
 - PRE : le paquet, les cartes vues et la date du jour sont donnés.
 - POST : la liste contient toutes les cartes à revoir, puis au maximum 20 nouvelles cartes. Aucune carte ne peut apparaitre deux fois.
+
+---
+# Lukas Da Silva Marques
+
+> Usage IA : texte rédigé par moi, Claude (IA) m'a guidé par des indices, a corrigé l'orthographe et a fait la mise en page.
+
+## Méthode 1 : next_review_date
+
+**Signature**
+
+```python
+def next_review_date(self, box: int, today: date) -> date:
+```
+
+**Code** : `return today + timedelta(days=self.INTERVALS[box])` (interval.py, classe LeitnerScheduler)
+
+**Ce que fait la méthode** : la méthode reçoit la date d'aujourd'hui et le numéro de la boîte. Par exemple, elle reçoit le 1er décembre et la boîte 3, qui correspond à 4 jours : 1 + 4 = 5, donc elle retourne le 5 décembre, la date à laquelle on reverra cette carte (RM-04).
+
+**Valeurs d'entrée/sortie**
+
+| Entrée | Sortie |
+|---|---|
+| boîte 1, le 01/12 | 02/12 |
+| boîte 5, le 01/12 | 17/12 |
+| boîte 4, le 28/12 | 05/01 |
+| boîte 0, le 01/12 | erreur (KeyError) |
+| boîte 6, le 01/12 | erreur (KeyError) |
+
+**Spécification**
+
+- PRE : la boîte est un nombre entier entre 1 et 5, et today est la date d'aujourd'hui.
+- POST : celle-ci retourne à quel moment la carte sera revue. Ne modifie rien.
