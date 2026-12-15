@@ -38,6 +38,6 @@ Une **Revision** garde la date de la session (`date`) et le résultat de la rép
 | Type | Utilisation |
 |---|---|
 | `int` | Identifiants, numéro d'étudiant, numéro de boîte |
-| `str` | Nom, mot de passe, e-mail, recto, verso |
+| `str` | Nom, mot de passe, e-mail, recto, verso, Réponse (juste, hésiter, fausse) |
 | `date` | Date de la révision |
-| `bool` | Réponse (juste ou fausse), résultat de `is_due()` |
+| `bool` | résultat de `is_due()` |
